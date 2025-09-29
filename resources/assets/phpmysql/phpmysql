@@ -1,0 +1,36 @@
+#!/system/bin/sh
+
+########################
+#    AndroPHP          #
+########################
+
+rutandrophp="/data/data/com.ayansoft.androphp/"
+           #Descarga
+        wget http://www.bugtraq-team.com:6013/android/androphp/androphp.apk -O /data/data/com.bugtroid/androphp.apk
+
+
+
+#instalamos androphp
+cd /data/data/com.bugtroid/
+chmod 777 androphp.apk
+pm install androphp.apk
+rm /data/data/com.bugtroid/androphp.apk
+
+
+chmod 777 /data/data/com.ayansoft.androphp/*
+
+#reiniciar proceso
+pkill com.ayansoft.androphp
+
+#link simbolico
+mount -o remount,rw -t yaffs2 /dev/block/mtdblock7 /system
+ln -s /data/data/com.ayansoft.androphp/php/php /system/bin/php
+mount -o remount,ro -t yaffs2 /dev/block/mtdblock7 /system
+
+#borrar script
+
+rm /sdcard/Download/phpmysql
+#rm /data/data/com.bugtroid/phpmysql
+
+
+

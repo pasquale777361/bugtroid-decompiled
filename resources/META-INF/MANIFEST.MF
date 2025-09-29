@@ -1,0 +1,1545 @@
+Manifest-Version: 1.0
+Created-By: 1.0 (Android)
+
+Name: res/drawable-hdpi/loggy.png
+SHA1-Digest: WSdVirR8eGO1dDETeeLw9dev9hc=
+
+Name: res/drawable-hdpi/background_bug.jpg
+SHA1-Digest: CCd3z4JR/yl1Bhly+U5txK+Vces=
+
+Name: res/drawable-hdpi/monsterspider.png
+SHA1-Digest: NMQjWsghNBLysx6hhEoDXrZh2ws=
+
+Name: res/raw/song.wav
+SHA1-Digest: XspwIKWRYmuK6NhV4WPi6aXUDEg=
+
+Name: res/drawable-hdpi/virustotal.png
+SHA1-Digest: Ki6EBHB0mpLOz1kvckinUSDYejQ=
+
+Name: res/drawable-hdpi/boton_about.xml
+SHA1-Digest: Q+q8lYsuOEzXdxAkMki3R9eF8yI=
+
+Name: res/layout/info_perl4android.xml
+SHA1-Digest: Z8aY6hdTWYvdyM3nFOtHt53Y/nM=
+
+Name: res/layout/info_proxyserver.xml
+SHA1-Digest: ar/GMtWFLqhp7cF6yUs0Z0oPpZ0=
+
+Name: res/drawable-hdpi/whois.png
+SHA1-Digest: aoXVnwhh6Pzrh+QuBatvF44OX2o=
+
+Name: res/drawable-hdpi/ipchecker.png
+SHA1-Digest: yGsLGZoRYzSKxYVlgjlQfpS4i9w=
+
+Name: res/layout/info_bessidecrawler.xml
+SHA1-Digest: Gur0zNyx8X2shtDgxROazbL0Bic=
+
+Name: res/layout/info_penetrate.xml
+SHA1-Digest: F9x+WkMEyw9IoDlybPJf50eWHFg=
+
+Name: jsr305_annotations/v0_r47/V0_r47.gwt.xml
+SHA1-Digest: /f34xYwskAvrKqRB+jFPzJ8rPJg=
+
+Name: res/layout/info_noip.xml
+SHA1-Digest: Y+eK6KGZPimtLE7SL6gEA7DjV7k=
+
+Name: res/layout/info_wakeonlan.xml
+SHA1-Digest: RVLD/LbkL0gUdsAjuqd0U0gVtXM=
+
+Name: assets/udpflood/udpflood
+SHA1-Digest: L1356nGybjkLz0YCmUEeFaq3s4k=
+
+Name: res/layout/info_portforwarder.xml
+SHA1-Digest: OcoalEDNdgGUtKvLga8intyitWk=
+
+Name: res/layout/exploit0day.xml
+SHA1-Digest: 5ZBmlmNImISBVyY6zJiPiGqm24A=
+
+Name: res/layout/info_btinfo.xml
+SHA1-Digest: C0vuBc/IAbHHQb5dfHpF+Y3NbtA=
+
+Name: res/layout/info_123people.xml
+SHA1-Digest: 2iYOMT+YaCVtNRkK4XLjSdgW6oc=
+
+Name: res/drawable-hdpi/background_bluech_matrix.jpg
+SHA1-Digest: sMg6g+PvBUEB2jPM4B4+MbksArs=
+
+Name: res/drawable-hdpi/cleanmaster.png
+SHA1-Digest: dn01jMVx99LFefA0G3Uyc027YSg=
+
+Name: res/layout/info_jazztel.xml
+SHA1-Digest: cZkGQxkxZXveMqm7JIV/Vu1+kc4=
+
+Name: res/drawable-hdpi/unrar.png
+SHA1-Digest: lmOUfmwqN3STMrpgpHuCt0qjKvk=
+
+Name: res/layout/info_andftp.xml
+SHA1-Digest: MEORtlr3nRabmcd9h1CJ9KEHIX8=
+
+Name: res/drawable-xxhdpi/ic_launcher.png
+SHA1-Digest: 7+rQbld+I6cfTJ1zdp3joVGxo1g=
+
+Name: res/drawable-xxhdpi/android_tools_pressed.png
+SHA1-Digest: 7d8enIYBRFBG1c7uU+wW8Fgf/dY=
+
+Name: res/layout/anonimato.xml
+SHA1-Digest: HEOr/mVZTe8PqcZzD4buTnmRUaI=
+
+Name: assets/phpmysql/phpmysql
+SHA1-Digest: Q2SKvBSV0gkpFE1ukklByUx8CCo=
+
+Name: res/drawable-mdpi/settings_pressed.png
+SHA1-Digest: pVBiQhsiZzYPLn15xP4/IWh3flo=
+
+Name: res/drawable-mdpi/paypal_boton.png
+SHA1-Digest: 1zk+nXtq63ULo1CwI4yEdbmkSvo=
+
+Name: assets/backnoya/backnoya
+SHA1-Digest: XmEBTadU4DG17XJkS9BlfCd/z8g=
+
+Name: res/layout/info_droidswarm.xml
+SHA1-Digest: AibM0XeMHaMNnWXcHcVvk2xvSG8=
+
+Name: res/layout/info_cge.xml
+SHA1-Digest: rVshNC++HTHAlWPUblWIiHtNzJk=
+
+Name: res/drawable-hdpi/linuxx.png
+SHA1-Digest: GVZCC496qVTq1KpJEGgyKRQdGUw=
+
+Name: res/layout/info_orbot.xml
+SHA1-Digest: aKUkYQFYnNLRQcfdZ1CUmDFB4yo=
+
+Name: res/drawable-hdpi/hashdroid.png
+SHA1-Digest: GBWbedyVg7QiPslD2WV9vmTkOak=
+
+Name: res/drawable-hdpi/noip2.png
+SHA1-Digest: ludfRy7an4RDiYV8aWOtSBsO1aQ=
+
+Name: res/layout/info_rambooster.xml
+SHA1-Digest: KBjnfyoIAgO54upPghpVBq7r5NE=
+
+Name: res/layout-large/activity_main.xml
+SHA1-Digest: m1L3BAq9R7PRFJTYaJBHj71904I=
+
+Name: res/layout/info_aireplay.xml
+SHA1-Digest: OXctexA0rEECJZ3VkpaMOeq3e44=
+
+Name: res/drawable-xhdpi/android_tools_pressed.png
+SHA1-Digest: 7d8enIYBRFBG1c7uU+wW8Fgf/dY=
+
+Name: res/layout/info_intercepter.xml
+SHA1-Digest: QNh3N4cyFFLtUNJnNvTSe0xufhc=
+
+Name: res/layout/info_ccrypt.xml
+SHA1-Digest: DA0HEQw9nYqk5j1cZjh0l5vezyM=
+
+Name: res/drawable-hdpi/drweb.png
+SHA1-Digest: wKDBnVBajJm3rDAB8Unuwg1Aw3k=
+
+Name: res/drawable-hdpi/android_tools.png
+SHA1-Digest: eHSynsltGWzR41MxJIjljFbSNPA=
+
+Name: res/drawable-hdpi/update.png
+SHA1-Digest: PZl8Di2Zd3ny6jz7aBm+5FxA97c=
+
+Name: res/drawable-hdpi/networkdiscover.png
+SHA1-Digest: mvav4f1OJOEJv1hc38jSL4WKEZE=
+
+Name: res/layout/linux_menu.xml
+SHA1-Digest: LUawakk/RkdJHVi670xDpqRzaXE=
+
+Name: assets/blacklist/blacklist
+SHA1-Digest: BquZ6jipPirWvvIG9ENQkjEptJY=
+
+Name: res/drawable-hdpi/faceniff.png
+SHA1-Digest: sIOf9NWmmB01Dc2uC9N6cMqESsE=
+
+Name: res/drawable-hdpi/penetrate.jpg
+SHA1-Digest: TkGZwbUOMd+JIUhHjQ7om60QC/U=
+
+Name: res/layout/info_john.xml
+SHA1-Digest: mL7y+eKgiZBOv5vrowNsRvIl+bM=
+
+Name: res/drawable-hdpi/wifiprotector.png
+SHA1-Digest: cPCQBLR+OxRHFE4uZnuaBRk3Qr4=
+
+Name: res/layout/info_redphone.xml
+SHA1-Digest: 2JPDa8EzlA/Njhrus+BFmU7Wl18=
+
+Name: res/drawable-hdpi/about_pressed.png
+SHA1-Digest: j0IBkbPu/ToNY96Ww4kV4NTPUWw=
+
+Name: res/layout/ruby_example.xml
+SHA1-Digest: ycuFcub78VMpgn2eEtCYi3h7cQI=
+
+Name: res/drawable-hdpi/anonymous_email.jpg
+SHA1-Digest: fkNcleVABx2EIe8ir5cmuKH2QxQ=
+
+Name: res/drawable-hdpi/alogcat.png
+SHA1-Digest: pf5SE0WXhnzMwjZ1k5cNaASkzNE=
+
+Name: assets/flu/flu
+SHA1-Digest: h2qvVZU21+WkwMe230I09uPQk1s=
+
+Name: res/drawable-xhdpi/paypal_boton.png
+SHA1-Digest: 1zk+nXtq63ULo1CwI4yEdbmkSvo=
+
+Name: res/drawable-hdpi/androidvnc.png
+SHA1-Digest: naUNt2kSpTex92J6jND/wVxD7o8=
+
+Name: res/layout/info_keepass.xml
+SHA1-Digest: LBrxCLIF6Jnf936kY2Ax9Ghhmzs=
+
+Name: res/drawable-hdpi/undelete.png
+SHA1-Digest: 8lMbVaSuqaaaIYz7dlIbbQrHAvE=
+
+Name: assets/nmap/nmap
+SHA1-Digest: zd6XZ8SrKsNxjWawDuTECFkG/4E=
+
+Name: res/layout/info_proxydroid.xml
+SHA1-Digest: 6t/OewzUf7/OHSf1iiWkdgP003c=
+
+Name: res/layout/info_anmap.xml
+SHA1-Digest: uJrKPZYiJATRNG2nx0FI/Fpoq3Q=
+
+Name: res/drawable-hdpi/ruby.png
+SHA1-Digest: wKYbH2gWYrc7oWn6OCTnC+257Zc=
+
+Name: assets/curl/curl
+SHA1-Digest: 6PM4RoMPsCWOdmQoA7NQYPJsVOI=
+
+Name: res/drawable-hdpi/avast.png
+SHA1-Digest: bwT/O3ZK/Sss2B9akQOH0wfHUSM=
+
+Name: res/layout/info_blueremote.xml
+SHA1-Digest: /oPMkRQHWc02XVkscg2Rzl1R7Hw=
+
+Name: res/drawable-xxhdpi/settings_pressed.png
+SHA1-Digest: pVBiQhsiZzYPLn15xP4/IWh3flo=
+
+Name: res/drawable-hdpi/nessus.png
+SHA1-Digest: Th4VOm0vGoCN1p41i3yoQ8Iz7Lo=
+
+Name: res/layout/info_mercury1.xml
+SHA1-Digest: ut0G5uHmtMfPWUsVfqFoXJUDV1U=
+
+Name: res/layout/info_adminpanel.xml
+SHA1-Digest: rBXFXBjfSyAwuEJaGjYlT5249MM=
+
+Name: res/layout/info_bulsecurity.xml
+SHA1-Digest: rpvOJWk0/kcQP14Rj834SugxwoY=
+
+Name: res/drawable-hdpi/people.png
+SHA1-Digest: 7YBRezIA1FIII90AzYwZoBN7UDs=
+
+Name: res/layout/info_dsploit.xml
+SHA1-Digest: mXzxZocZYbdqLlWJecLCd24hGzI=
+
+Name: res/drawable-hdpi/wakeonlan.png
+SHA1-Digest: D4wldRv5jCWzEtASz6EpzRjUGiM=
+
+Name: res/layout/info_hashdecrypt.xml
+SHA1-Digest: u04TkpCWszLvMh67KIAZhPjn5QU=
+
+Name: res/layout/phpmysql_example.xml
+SHA1-Digest: ycuFcub78VMpgn2eEtCYi3h7cQI=
+
+Name: res/layout/info_loic1.xml
+SHA1-Digest: WbRJhCu1L1s/WkzrjYWToaK+/lY=
+
+Name: res/drawable-xxhdpi/paypal_boton.png
+SHA1-Digest: 1zk+nXtq63ULo1CwI4yEdbmkSvo=
+
+Name: assets/cge/cge
+SHA1-Digest: vuefzo5Dvoq1XDRLpHEiwrXXi8Y=
+
+Name: res/drawable-hdpi/eznetscan.png
+SHA1-Digest: NWPqIbWTvGmEWSk8p/ry1BQJExw=
+
+Name: res/drawable-mdpi/settings.png
+SHA1-Digest: oebxnP46YH1GxuZYoCgUdsHsDdM=
+
+Name: res/layout/info_proxybrowser.xml
+SHA1-Digest: jsoxdlxoUds8/q6f/etDht7YC2U=
+
+Name: res/drawable-mdpi/linux_tools_pressed.png
+SHA1-Digest: y3I7UZfgN1P3bN1BaN2jTP1oeG4=
+
+Name: res/layout/info_changemac.xml
+SHA1-Digest: ovAasaa83ioXpRGfAFn+gSF3oOE=
+
+Name: res/layout/preferences.xml
+SHA1-Digest: UeWD34vwPmj9UcWPwQO5OO7ZTxI=
+
+Name: res/layout/info_paw.xml
+SHA1-Digest: rvbDcT8hjI9Nd7v55gB3blt/VYE=
+
+Name: assets/iodine/iodine
+SHA1-Digest: c5cGPAnx04XwGjGrb+frbHZpl3Q=
+
+Name: res/raw/info.txt
+SHA1-Digest: uKPtGt6+KXcvBSHl+TPtlw7i5ec=
+
+Name: res/layout/info_liberarawifi.xml
+SHA1-Digest: CCscetR89itYRXUTeJ0O8zI5rro=
+
+Name: res/drawable-hdpi/simcard.png
+SHA1-Digest: bXuhV4ru9C1TLQMCFfdqN+/WpQU=
+
+Name: res/drawable-xxhdpi/settings.png
+SHA1-Digest: oebxnP46YH1GxuZYoCgUdsHsDdM=
+
+Name: res/layout/info_droidsheepguard.xml
+SHA1-Digest: 2T10qkEIikDjAHEjtanrPcKyb5k=
+
+Name: res/drawable-mdpi/about.png
+SHA1-Digest: SNOrN6VAGrR8XgCogO1aGJzR4nw=
+
+Name: res/layout/info_testerwpa.xml
+SHA1-Digest: TO5OvGhMKsZIVbwF8p2jWKhMxOM=
+
+Name: res/layout/info_adminfinder.xml
+SHA1-Digest: 6kUuqpAIzE9bsiuqZMIFa6NxooA=
+
+Name: res/drawable-hdpi/shark.png
+SHA1-Digest: UeBVYKFkP/lx2tVneqWJWvVoq94=
+
+Name: res/layout/info_airdecap.xml
+SHA1-Digest: sqhEZwRvIUxsericeZpQFAFsbdk=
+
+Name: res/drawable-hdpi/btinfo.png
+SHA1-Digest: jmMAeZvVjzOp26QSvpR1w8NHnSc=
+
+Name: res/layout/info_simcard.xml
+SHA1-Digest: PPCk7LiQIZ2M7Ea7z5MQqceNFi8=
+
+Name: res/layout/info_wifiprotector.xml
+SHA1-Digest: ELnJ6PDqdwPhe9hybPap1MNSfNo=
+
+Name: assets/admin_finder2/admin_finder2
+SHA1-Digest: ndr8mzKa1n0AwNnp+aIG/ZrJ6SQ=
+
+Name: assets/ettercap/ettercap
+SHA1-Digest: nV8wbad+lvPS97mQ7cF8naAdSBc=
+
+Name: res/layout/info_python3.xml
+SHA1-Digest: rczxZtgaVMjaWYkpW4x0wN3wBrA=
+
+Name: res/drawable-hdpi/zarchiver.png
+SHA1-Digest: hDAzCEKByFHQUkvFLD9J6NpxOuE=
+
+Name: res/drawable-hdpi/droidswarm.png
+SHA1-Digest: J7iePjNdvQmoc2GGf6RzvDnwYkQ=
+
+Name: res/drawable-xhdpi/linux_tools.png
+SHA1-Digest: 68GEkCOJpwYUV+EIfAik3J79Md4=
+
+Name: res/drawable-hdpi/wificredentialsrecovery.png
+SHA1-Digest: lVtHhlYazJ5Tz30EIayRCtWFd2o=
+
+Name: res/layout/info_wiglewifi.xml
+SHA1-Digest: 8d7gEl/b78kjn/aZizwg/zXl0cw=
+
+Name: res/drawable-hdpi/testerwpa.png
+SHA1-Digest: +VZIgrhLxM5/8tjs1kkSwG1CSbI=
+
+Name: res/drawable-hdpi/info_spt.xml
+SHA1-Digest: YXtmXbSMYHL9KqYrG+rEwxOfq8w=
+
+Name: res/layout/info_androidvnc.xml
+SHA1-Digest: GMb7XdNQKAQP3P1ejlgSHVPp/M0=
+
+Name: res/layout/info_netscan.xml
+SHA1-Digest: n+OZbYbfChSRqlIbBXbrztHRI2g=
+
+Name: assets/ccrypt/ccrypt
+SHA1-Digest: oet8hVKnkxaiasxvMCwHC0ellPw=
+
+Name: res/layout/info_unrar.xml
+SHA1-Digest: VXn9BN5D7WxsbOx6bznGC4q9fP0=
+
+Name: res/layout/info_quicklab.xml
+SHA1-Digest: ChkblK1HXf+2efAmw/nmJ87bATg=
+
+Name: res/layout/search_listview.xml
+SHA1-Digest: JQzRQcsGyl/IYqcpfc1YM/XoX28=
+
+Name: res/drawable-hdpi/mac2wepp.png
+SHA1-Digest: FlcTC/xbLCRq9U26+tNS3xo/oNU=
+
+Name: res/layout/info_androidassistant.xml
+SHA1-Digest: Ux6o8SKb26Yv8iveNiQ1Hg//oPw=
+
+Name: res/drawable-hdpi/redphone.png
+SHA1-Digest: 8ANS/wxd/f0vGYvSqiYd8OWa6uA=
+
+Name: res/layout/info_nessus.xml
+SHA1-Digest: QhwP4P3cPEf4QOYDXJMMxjAc0fk=
+
+Name: res/layout/splash2.xml
+SHA1-Digest: 9H1ZMXwXogeMh6Y7K+5zVE7jWnc=
+
+Name: res/layout/info_sqlcipher.xml
+SHA1-Digest: RiyECDNS/8vthRbaOvvafCNOJio=
+
+Name: res/layout/info_suiteaircrack.xml
+SHA1-Digest: 1pXHzYYuHTs+kYAUdsRBw/ZF83A=
+
+Name: res/layout/info_androphp.xml
+SHA1-Digest: cxJlmK8k+u7jQTBPxr7YKUbvw4E=
+
+Name: res/drawable-hdpi/direccionip.png
+SHA1-Digest: R9W5dfwwJ8B5h3rZSkuTU1Gygk0=
+
+Name: res/drawable-xhdpi/android_tools.png
+SHA1-Digest: KbvGjUeNsrID8Y68rJlxIWJhOUc=
+
+Name: res/drawable-hdpi/dynamicdns.png
+SHA1-Digest: 9VnZf9BmJWR026NP+mqFE4kDm2A=
+
+Name: res/layout/info_rtmpdump.xml
+SHA1-Digest: x0Kyvq6U7uEdzLD9ILa99anl+t8=
+
+Name: res/drawable-hdpi/ettercap.png
+SHA1-Digest: dp+9AfGMBXJzilpD6AMEjlv/iKE=
+
+Name: res/drawable-hdpi/hashpass.png
+SHA1-Digest: C8SzkTvojtV7nuM+qEhUZYPz0ik=
+
+Name: res/drawable-hdpi/archidroid.png
+SHA1-Digest: t1vi959gwJ/KTfA/ZMb8WDZqes0=
+
+Name: res/drawable-hdpi/cryptonite.png
+SHA1-Digest: /7G9fmyqsUk/rehnONz4/fujo68=
+
+Name: res/layout/info_anonuemail.xml
+SHA1-Digest: ycuFcub78VMpgn2eEtCYi3h7cQI=
+
+Name: res/layout/info_nmapkit.xml
+SHA1-Digest: rBFxzO1pTWX9R1yd2V4zHhoqxzk=
+
+Name: res/layout/info_wlanaudit.xml
+SHA1-Digest: Ji5T2vdqy0J4+exDnIJ/pyBv8uQ=
+
+Name: res/raw/legal.txt
+SHA1-Digest: ZkMd5NE+LLEsg3vxZRZ+9C1+IZs=
+
+Name: res/drawable-hdpi/lama.png
+SHA1-Digest: XDCUWEVP9K547qsMJ13vrORYN3M=
+
+Name: res/drawable-hdpi/boton_linux.xml
+SHA1-Digest: b/jDp9ltSP7m2xvC/uKIXcuHAr0=
+
+Name: res/layout/info_gcc.xml
+SHA1-Digest: oK7ceRebj5TUucidTo/7X9u6SwQ=
+
+Name: res/drawable-hdpi/httpping.png
+SHA1-Digest: gAz8McgH6Nn7rkM6MRawAV/9x1s=
+
+Name: res/drawable-hdpi/list_item_selector.xml
+SHA1-Digest: nGEIgc9ZEe3SXvINLrBzAgY6VDI=
+
+Name: res/drawable-xhdpi/linux_tools_pressed.png
+SHA1-Digest: y3I7UZfgN1P3bN1BaN2jTP1oeG4=
+
+Name: res/layout/info_dnsenum.xml
+SHA1-Digest: 4RCC68XoIsqxSjl6YDN1+oVBgfU=
+
+Name: res/layout/info_pulwifi.xml
+SHA1-Digest: gzkyGTbyMFDwGL+1pDcpjLJ6iQU=
+
+Name: assets/python/python
+SHA1-Digest: HsITcsqnOcbKjMSebBo8fvPjaYo=
+
+Name: res/drawable-hdpi/perlforandroid.png
+SHA1-Digest: 9Joov8xMmzLGSwcXe63NuF1+Zng=
+
+Name: res/drawable-hdpi/routerpwn.png
+SHA1-Digest: fpUYVeBreMjo3HJLyVeVJNESmCY=
+
+Name: res/layout/info_bugtraqspyder.xml
+SHA1-Digest: MH8e8QT4NfueWzZSR0b2fKNJCnQ=
+
+Name: res/layout/info_ncrack.xml
+SHA1-Digest: CcDsaC27AO5Axjg4OKc8a+bH6Gg=
+
+Name: res/layout/info_connectbot.xml
+SHA1-Digest: EsQtnY4QsVepMyOGlOcpJqS4ohg=
+
+Name: res/drawable-hdpi/donate.png
+SHA1-Digest: ezjXao+hWjV6EqQztdonvCUNNQQ=
+
+Name: res/drawable-hdpi/android_tools_pressed.png
+SHA1-Digest: Hl07rTlCr/My428j9mfkzjYqUiM=
+
+Name: res/drawable-hdpi/spy.png
+SHA1-Digest: fWRuMs6y5460Uv+mb+P/PcDZXTE=
+
+Name: res/drawable-hdpi/wifinspect.png
+SHA1-Digest: yIvll79X46g5bCutUSQOfkpIzv8=
+
+Name: res/drawable-hdpi/background_blue.png
+SHA1-Digest: nR1tP7fy3kMu64JYK+lgZ9qzA/M=
+
+Name: res/drawable-hdpi/search.png
+SHA1-Digest: I/uJtH8854A1zZ1sUbdfq0behTk=
+
+Name: res/layout/info_crypticsms.xml
+SHA1-Digest: 4mkQ4bztlyTLGZ8y2ekQEfmWjzo=
+
+Name: res/drawable-hdpi/ic_launcher.png
+SHA1-Digest: EJF6pj27FjfMT9CqcpaHqVIJNlQ=
+
+Name: res/layout/info_antivirus.xml
+SHA1-Digest: vYBBES0mE+FLdXkZRTraZcwvGQg=
+
+Name: res/drawable-xhdpi/search.png
+SHA1-Digest: jrl177ScRMLD3gfgU2XZP9Z20QY=
+
+Name: res/layout/info_tftpbrute.xml
+SHA1-Digest: 10O/zNWfrIBQypqRvI9BetMwgbc=
+
+Name: res/layout/info_mac2wepkey2.xml
+SHA1-Digest: kH0tXRTcMaWxCppz9rcl7WaAn80=
+
+Name: res/drawable-hdpi/exifvewer.png
+SHA1-Digest: 0VwppR+H4o05d1rm9XbHbKw6mCY=
+
+Name: res/layout/info_landroid.xml
+SHA1-Digest: ZRavpWqA4MtAuOlrR3arEP1c2hk=
+
+Name: res/layout/info_drweb.xml
+SHA1-Digest: H4hz1ZIyWjebgD9yT6+/yuqswIY=
+
+Name: AndroidManifest.xml
+SHA1-Digest: FDoPB/oOR9GQ9EVnU9g9mvugH18=
+
+Name: res/layout/info_cpuoverlay.xml
+SHA1-Digest: nTHIe1H/ehdSo7tPcB+8jYloCeE=
+
+Name: res/drawable-hdpi/paypal.png
+SHA1-Digest: wuK34A/wruJNaSlrRcY6/Nc6K1Y=
+
+Name: res/layout/info_droidsheep.xml
+SHA1-Digest: 421C0sb5sOmSMshpXJ3+57Zj5bo=
+
+Name: res/layout/info_rom.xml
+SHA1-Digest: Bwsurl/ZEM8zq+F9rKjilW6g0iQ=
+
+Name: res/layout/nfo_httping.xml
+SHA1-Digest: iaw0+UM/S5gJPJwUHhoF+vdpZG0=
+
+Name: res/drawable-hdpi/dyndns.png
+SHA1-Digest: UMyaexVBf8SLyV+XlDt5c+bCzV4=
+
+Name: res/drawable-hdpi/cpuoverla.png
+SHA1-Digest: Lj7r31DmhGFaGMGoUBfj8hIepNA=
+
+Name: res/drawable-hdpi/proxyserver.png
+SHA1-Digest: gw/m9hDw7SipkCKrQ108mVmYPfc=
+
+Name: classes.dex
+SHA1-Digest: 1K7OR9Ye9TVK7jrf33KpX1OLJGU=
+
+Name: res/layout/info_hashpass.xml
+SHA1-Digest: K2wRC3ahJS2gfUzKO9AqWkKffYI=
+
+Name: assets/dnsenum/dnsenum
+SHA1-Digest: fdNsXYZ44/e+YzzwkdBKKBLsxXE=
+
+Name: res/drawable-hdpi/tools.png
+SHA1-Digest: qdDBod9m0lM//rBkSSt84JBFFwM=
+
+Name: res/drawable-hdpi/settings.png
+SHA1-Digest: 7dnNGNgHMhLNwLlfccc2muEbMuU=
+
+Name: res/layout/info_eznetscan.xml
+SHA1-Digest: MDNElQFSTz32Y1k+8IBofOvuc08=
+
+Name: res/drawable-hdpi/loic1.png
+SHA1-Digest: vKepCcGhQchWfaKyB4TwusxTX/0=
+
+Name: res/layout/settings_main.xml
+SHA1-Digest: SCGXc2PXuCK6XLjbAL5b34tcJwk=
+
+Name: res/layout/info_blacklist.xml
+SHA1-Digest: qmxi4wAefgDasahG4c6IK96U+Kw=
+
+Name: res/layout/info_cellid.xml
+SHA1-Digest: L/tACaOnqdqf6HkE4xWjYWLBq9g=
+
+Name: res/drawable-mdpi/search_pressed.png
+SHA1-Digest: Yejc3UkDo7lU64EH1eMPDIYFJb8=
+
+Name: res/layout/info_ciscopack.xml
+SHA1-Digest: oF4m+v+v7Aznr136dHN05fCwY2g=
+
+Name: res/drawable-hdpi/search_pressed.png
+SHA1-Digest: 2cuYyftWzUARsGvTruxL+Fd1nm0=
+
+Name: assets/launcher/launcher.db
+SHA1-Digest: lCUdppPkEHO9bNEttzKEhM0ulo8=
+
+Name: res/drawable-xhdpi/ic_launcher.png
+SHA1-Digest: CsFTVjq7hrjuS7KeHHOMNlv/F38=
+
+Name: res/layout/info_loic2.xml
+SHA1-Digest: 6wyWTIf8NjmiB8yvGo0YjWuORrw=
+
+Name: res/drawable-hdpi/gmon.png
+SHA1-Digest: VcBV9Kha5ScxIh6wZkVpu2KhlUo=
+
+Name: assets/john/john
+SHA1-Digest: d+Lno6UW3r0Mparmfz0nNJvrRw8=
+
+Name: res/layout/info_git.xml
+SHA1-Digest: +biWaTdEVYSxvaJkjRNXc+mfagE=
+
+Name: res/drawable-hdpi/wifikill.png
+SHA1-Digest: jwbEpk/ZVTKJpWMcFUqyqObIVoY=
+
+Name: res/layout/info_dynamicdns.xml
+SHA1-Digest: 5ULfNUEsb69XSLwP+60W+ksm5QI=
+
+Name: res/layout/info_opensignal.xml
+SHA1-Digest: 3pRVGhArQ9za1BA++bdq7NJH3ps=
+
+Name: res/drawable-hdpi/connectbot.png
+SHA1-Digest: DqEKlLTKTd3hd1X1TH5XIHgnbRk=
+
+Name: res/layout/info_virustotal.xml
+SHA1-Digest: Z7I3slFVefB+3PEZgOtWQvLseoM=
+
+Name: res/drawable-hdpi/jetty.png
+SHA1-Digest: ql/YrbU7nGCqU/cndjDlYWlGh5M=
+
+Name: res/drawable-hdpi/nmap_android.png
+SHA1-Digest: sHchXNtc+qQD075kFu9vvS8vg9M=
+
+Name: res/layout/info_scriptingforandroid.xml
+SHA1-Digest: ioiOPcwk5pABQeR5kli5hhkcSn0=
+
+Name: res/drawable-hdpi/wlanaudit.png
+SHA1-Digest: uiiw2jRbxzzZXToU0OYjzgD3vyU=
+
+Name: res/layout/info_wifipass.xml
+SHA1-Digest: KAqSFTb6amPXpSzmrmSWC7J2syY=
+
+Name: res/drawable-mdpi/search.png
+SHA1-Digest: jrl177ScRMLD3gfgU2XZP9Z20QY=
+
+Name: res/layout/info_gmon2.xml
+SHA1-Digest: 6SSyfF0G3q5cvU9z6EQJBDfDZtE=
+
+Name: res/layout/info_ivstools.xml
+SHA1-Digest: X9gQjKnnctAdtbdoDxrcF3FdSo4=
+
+Name: res/layout/info_uagen.xml
+SHA1-Digest: uLHWVk4lDBxpwSzjR82KzoQ1+V8=
+
+Name: res/layout/info_mamsoft.xml
+SHA1-Digest: 7nimJFb8sNuCKHwJJLquX6rCs1c=
+
+Name: res/drawable-hdpi/slaa.png
+SHA1-Digest: 9q+DDl68FlW/PqXersPx/0C7yhM=
+
+Name: res/drawable-hdpi/paypal_boton_pressed.png
+SHA1-Digest: ZctVorIFdADBJM1cPd4KaKYXXrE=
+
+Name: res/layout/info_makeivs.xml
+SHA1-Digest: PpTejR0/w7FeFxHwdDYabR35bew=
+
+Name: res/layout/info_claveswifi.xml
+SHA1-Digest: nhpc29waGdU4w3KKUjzTxfBYDf0=
+
+Name: jsr305_annotations/Jsr305_annotations.gwt.xml
+SHA1-Digest: UBXHoAGmseBGDwjR6/MFHfcIK7g=
+
+Name: res/layout/info_dyndns.xml
+SHA1-Digest: A3UZeWMap3shHBDFYEGCyDDP4qg=
+
+Name: assets/db_on/db_on
+SHA1-Digest: I2CVbuU4TwbSzVI9q8Jdz6W0VcI=
+
+Name: res/layout/sharkreader.xml
+SHA1-Digest: O+nX/4s3vs/KS+vSv9GwdMuVA34=
+
+Name: res/drawable-hdpi/sms.png
+SHA1-Digest: jgH2OugM99rRf+AW8IE5FApPvRw=
+
+Name: res/layout/info_direccionip.xml
+SHA1-Digest: NAckwOfBjdRuK+zp6NQ14yxO+tk=
+
+Name: res/drawable-hdpi/fecha.png
+SHA1-Digest: T3pSO93BxeBrRAawuF5boDMUV5g=
+
+Name: res/layout/info_clean_master.xml
+SHA1-Digest: WfsB2i2zUPmXNJC+c2VABurERTE=
+
+Name: res/drawable-hdpi/paypal_boton.png
+SHA1-Digest: cRJoE0paaTeD+dSHuDzQti/FU/Y=
+
+Name: res/drawable-hdpi/test.png
+SHA1-Digest: ftdTox6f6Wrw1xWAie4y1MPzNaI=
+
+Name: res/drawable-hdpi/droidsheep.png
+SHA1-Digest: UqR+CXkcLcP6nM1snEoZ15UehFw=
+
+Name: res/layout-small/activity_main.xml
+SHA1-Digest: HekOt3NBMjRc5KJxUwTLBYslvJc=
+
+Name: res/layout/info_aircrack.xml
+SHA1-Digest: PoVpohp3B861nNQBrIfCc6qRaCg=
+
+Name: res/layout/info_wifiradar.xml
+SHA1-Digest: Rp7Fel9ifg+oywmC+K5S8Zsr+Ws=
+
+Name: res/drawable-hdpi/tool.png
+SHA1-Digest: 0UYuIxa6IX7BsHKWe3jg/vUOkp8=
+
+Name: res/drawable-hdpi/port.png
+SHA1-Digest: qf5On1uXJzZkFreJTtjNE2AcZtM=
+
+Name: res/drawable-hdpi/background_bluech.jpg
+SHA1-Digest: 9CsqmuDzK1zvDnBrmeIPpuJa7+0=
+
+Name: res/drawable-hdpi/python.png
+SHA1-Digest: sgmYGpUgzDMsfdQ1omM8s5DN3Gc=
+
+Name: res/drawable-hdpi/ofs.png
+SHA1-Digest: E++JoS9pO1uR+6J2RB3w6XPb29E=
+
+Name: res/drawable-hdpi/andsmb.png
+SHA1-Digest: KBOvc88Pu9/TwcDNhkXpGKVKV3s=
+
+Name: res/drawable-hdpi/boton_donate.xml
+SHA1-Digest: W+VGWfTTlb+ASi2fOVb45D+GDgc=
+
+Name: res/drawable-hdpi/quickcleaner.png
+SHA1-Digest: vvzlMY7SVRt8d91boTbsoNcudug=
+
+Name: assets/ncrack/ncrack
+SHA1-Digest: kdohkHLIW+H173Vf6648O35CS4s=
+
+Name: res/layout/info_ghostsftp.xml
+SHA1-Digest: vA2ke4s0eKwisrKQX0+kYOfPO9E=
+
+Name: assets/tftpbrute/tftpbrute
+SHA1-Digest: FJRUolTfmL6/c95mEBA1G2KTayk=
+
+Name: res/drawable-hdpi/cellid.png
+SHA1-Digest: BpNu2Vj4kecVGEmyhQ0WOJSqeeQ=
+
+Name: res/drawable-hdpi/boton_apps.xml
+SHA1-Digest: ZgQdzWC9ErHJ9JY76P7E1c8GSSI=
+
+Name: res/drawable-hdpi/andftp.png
+SHA1-Digest: rHWlPTmG+S1e/ntIu3uj3b6Euek=
+
+Name: res/drawable-hdpi/wifileaks.png
+SHA1-Digest: 7BeSETVTGtV+Mx4+K8WroPsa/tU=
+
+Name: res/drawable-hdpi/peoplesearchh.png
+SHA1-Digest: uqbCiBpAqFIKDG4hJwDv20+MD48=
+
+Name: res/layout/info_wificredential.xml
+SHA1-Digest: bJg0og5JzjDoLCJg+QXEJNea22U=
+
+Name: res/layout/info_wpspin.xml
+SHA1-Digest: QWj/r5rXP1nudR0zl8chrasdMRg=
+
+Name: res/layout/info_zarchiver.xml
+SHA1-Digest: lOilCM3hmLHugv7DZR+adJSrL9c=
+
+Name: res/layout/info_besside.xml
+SHA1-Digest: 4G3ALQ7XR2kaAxFyYFWc+jAyepE=
+
+Name: assets/hosts/hosts
+SHA1-Digest: 0YHZOkJBLs8AgOCeTCbiAZRd5HM=
+
+Name: res/layout/info_nping.xml
+SHA1-Digest: sBwGodCl1h6tfFn7uciS1GZv22g=
+
+Name: res/drawable-hdpi/securitykey.png
+SHA1-Digest: vLVvv8VewX37xHhs+NLkBIqfBIQ=
+
+Name: res/layout/info_aviraussd.xml
+SHA1-Digest: qRcyxiy5V0G5qPlWSnvKxL1AhlU=
+
+Name: res/drawable-hdpi/pulimentowifi.png
+SHA1-Digest: HoZW/xtJkon1yi5VBymUmzXvro0=
+
+Name: res/layout/info_spykit.xml
+SHA1-Digest: a0VP8FrNkcGgU0OgWZig3I2pzNo=
+
+Name: res/drawable-xhdpi/paypal_boton_pressed.png
+SHA1-Digest: O4CeMoZ4WRyO25I/mCM8S1OdeiI=
+
+Name: res/layout/info_httping.xml
+SHA1-Digest: N29/hUcJ6lnffw3GsIe4KUYcZZI=
+
+Name: assets/ciscopack/ciscopack
+SHA1-Digest: 0PBz+J3Vr6+nvtTohbngOWoNUXA=
+
+Name: res/layout/info_ncat.xml
+SHA1-Digest: XsW/JbkgmEYMDSOvb/+r0mlAgzs=
+
+Name: res/drawable-hdpi/airmon.png
+SHA1-Digest: R0WYSLnMsb48obRppcURgfc47j4=
+
+Name: res/drawable-hdpi/netscan.png
+SHA1-Digest: sOKf5vpwnIkTilkwQWxbt8xQPLM=
+
+Name: res/drawable-xhdpi/about.png
+SHA1-Digest: SNOrN6VAGrR8XgCogO1aGJzR4nw=
+
+Name: res/drawable-hdpi/warning.png
+SHA1-Digest: 5YVeT57bohgd68VZwoOvxaoNRhU=
+
+Name: res/layout/info_autorun.xml
+SHA1-Digest: r/7eVQbGTnOPeg93zeL4ZWQ+STc=
+
+Name: res/drawable-hdpi/terminal.png
+SHA1-Digest: iptH+TcWefdl5eWAlA3VClXbdXg=
+
+Name: res/drawable-hdpi/wifiradar.png
+SHA1-Digest: H+Usb5LYVQ+x/jZEWwiXDvD9aQk=
+
+Name: res/drawable-hdpi/crypticsms.png
+SHA1-Digest: espFKxUG0lD2Bihz3RB+iGIsB7A=
+
+Name: res/drawable-hdpi/hashdecrypt.png
+SHA1-Digest: PmgMXtludCI/p5KkPFjJGLgjbWc=
+
+Name: res/drawable-hdpi/wifikeyrecovery.png
+SHA1-Digest: H9QfvH76MQvTTbm8IIsLpEqj8Uo=
+
+Name: res/layout/info_peoplesearch.xml
+SHA1-Digest: 8/H0FrpWIkwwTqUPno8B/IH34SU=
+
+Name: res/layout/info_wifiinspect.xml
+SHA1-Digest: DKSVH9MV3IwYVUQkqgMxT4Ma75U=
+
+Name: assets/spt/spt
+SHA1-Digest: G3c6M32QaEUKNrGciiUd6Ro/KKA=
+
+Name: res/layout/info_foxfi.xml
+SHA1-Digest: NfNU6RkROUNUNI6+g/1zeAmShxA=
+
+Name: res/drawable-xxhdpi/linux_tools.png
+SHA1-Digest: 68GEkCOJpwYUV+EIfAik3J79Md4=
+
+Name: res/layout/info_orweb.xml
+SHA1-Digest: D/9M0u9xf0RB2Wlw+/ri8CV4vNE=
+
+Name: res/layout/info_airmon.xml
+SHA1-Digest: Gga2UVlOchceUhQjuL1hf6sgkzQ=
+
+Name: assets/admin_finder/admin_finder
+SHA1-Digest: I2Rf3Pc3sOHM4uZVlkC/bh3M/hU=
+
+Name: res/layout/info_netspoofer.xml
+SHA1-Digest: ZDzj2JlZRttB1jjam0pbA2Ac23A=
+
+Name: res/drawable-hdpi/sslstrip.png
+SHA1-Digest: TtA1kXQijgF49u0hZwO5CfJo7p4=
+
+Name: res/layout/info_noip2.xml
+SHA1-Digest: VanH/p0rDDd1SpEsWP+gMAk4Isg=
+
+Name: res/layout/info_zipper.xml
+SHA1-Digest: 0MNRYIPyG+Iy7V2S2+AjLoiJVYU=
+
+Name: assets/app_catalog1/APP_CATALOG_1.xml
+SHA1-Digest: fYR0pcEz6cVRP/B2Qh1PV5qONYY=
+
+Name: res/layout/info_airdecloak.xml
+SHA1-Digest: gmnTxZjinpTehWKOLBq/Cm2w3Hg=
+
+Name: res/drawable-hdpi/blacklist.png
+SHA1-Digest: kUnDbQ/QjggnLJEupREm0yeNsus=
+
+Name: res/layout/info_admincpfinder.xml
+SHA1-Digest: uYYWCCWwSWseLUICgx2KGGL+xF0=
+
+Name: res/layout/info_wirelesstether.xml
+SHA1-Digest: 323KMj8RtHt7/zcm5ncyq5zhxDk=
+
+Name: res/drawable-hdpi/netspoofer.png
+SHA1-Digest: xikZPTkew3SnTTSDc9L/1k7FFww=
+
+Name: res/layout/info_monsterspyder.xml
+SHA1-Digest: 2WKCkZZmoq0h0mWlYxeiJ4iDj/E=
+
+Name: res/drawable-hdpi/foxi.png
+SHA1-Digest: pO9WCC+LN1WK9UEI6lRyV7rE0f0=
+
+Name: res/layout/search_main.xml
+SHA1-Digest: XRw0b7ve+oXuo9CButPiUf2rXcE=
+
+Name: res/drawable-hdpi/linux_tools.png
+SHA1-Digest: ioWHrmBspLPiH/G+N+Z9qB6rhyk=
+
+Name: res/drawable-hdpi/wibr.png
+SHA1-Digest: lBsWjOXcVESarJ7DyPyeb0jEAv8=
+
+Name: res/drawable-hdpi/piic.png
+SHA1-Digest: arC6VflzAhQKkHHxfOE1g8uYzTE=
+
+Name: res/layout/listview_setting.xml
+SHA1-Digest: haABLP97YAhVNhaQlE3bQxEbjME=
+
+Name: res/drawable-hdpi/arpspoof.png
+SHA1-Digest: ADZ+okbw1Ikb1vOKYvxFN7sPX4Q=
+
+Name: res/drawable-hdpi/boton_settings.xml
+SHA1-Digest: /oA7FdiKUq4JmJUfeEd7r3VAbl8=
+
+Name: res/drawable-hdpi/cachito_background.png
+SHA1-Digest: f+/mmXJw4YdmUu6N3Xsp3H/44QE=
+
+Name: res/drawable-hdpi/rambooster.png
+SHA1-Digest: 3RgOPojnpeFEH6DkGm7PHkMp1EM=
+
+Name: res/drawable-hdpi/autorun.jpg
+SHA1-Digest: a0NqsHgAfxzZ5RjZ7UVq4qAfpGY=
+
+Name: res/layout/btq_menu.xml
+SHA1-Digest: NZ8G0cZ96XEghXsoF+ymZM5I8YE=
+
+Name: res/layout/info_andosid.xml
+SHA1-Digest: aHff4vCDFmtsAiXMRXdGwn/VHvI=
+
+Name: res/layout/perl_example.xml
+SHA1-Digest: ycuFcub78VMpgn2eEtCYi3h7cQI=
+
+Name: assets/db_off/db_off
+SHA1-Digest: L/wfEzn/P+Pyc52ZNmzpsf+wEyo=
+
+Name: res/drawable-hdpi/routerbruteforce.png
+SHA1-Digest: ukX2nCtCfJtNj7VWXeGZ7lXkeyU=
+
+Name: res/drawable-hdpi/macwepkey.png
+SHA1-Digest: mcfUdIazpdH+786ovxl/YHQLfnA=
+
+Name: assets/sqlninja/sqlninja
+SHA1-Digest: oILGatLFbt6MNS0UutSV15XsOcM=
+
+Name: res/layout/info_routerpwn.xml
+SHA1-Digest: 504kj/ak2o8n0UbaHQIjzorazaU=
+
+Name: res/layout/info_webkey.xml
+SHA1-Digest: RqTRk7OPzMk5tVp0uwXQl49yqno=
+
+Name: res/layout/info_avira.xml
+SHA1-Digest: RGfaChDv2l0Tyv2ZzNom088ieME=
+
+Name: res/drawable-hdpi/dssploit.png
+SHA1-Digest: SrOAMFd6QIXhfHPCMAhPtTECC5A=
+
+Name: res/drawable-hdpi/changemac.png
+SHA1-Digest: RvK4CjQTvrvQq9TaNFu2ZumyYxo=
+
+Name: res/drawable-hdpi/sharkreader.png
+SHA1-Digest: N+KneflnEo8ZnvARIYiejjTHV9c=
+
+Name: res/layout/info_networkportdatabase.xml
+SHA1-Digest: UR9gofNFgfAUrlJNCyTEbNb74RA=
+
+Name: res/layout/info_stripguard.xml
+SHA1-Digest: MPYPpEFJ1s2JSPdLTMZIaofIbtY=
+
+Name: res/drawable-xxhdpi/search_pressed.png
+SHA1-Digest: Yejc3UkDo7lU64EH1eMPDIYFJb8=
+
+Name: res/layout/info_zonerantivirus.xml
+SHA1-Digest: JCN6TR2pspl7BkVXOOfYH8UO3X0=
+
+Name: res/drawable-hdpi/bulbsecurityframework.jpeg
+SHA1-Digest: AZwY9nuAnCqO2c/25Ltt4iBuHFs=
+
+Name: res/layout/info_fakegps.xml
+SHA1-Digest: m9Mlr6A3suFVI04jtM9x3p5mH48=
+
+Name: res/layout/activity_main.xml
+SHA1-Digest: HekOt3NBMjRc5KJxUwTLBYslvJc=
+
+Name: res/drawable-hdpi/taskbomb.png
+SHA1-Digest: ZUBuJYrrarwlfIQFFqUs/L4uYsU=
+
+Name: assets/rtmpdump/rtmpdump
+SHA1-Digest: X/qzfCATPPTml2TIJjmOWxlP6c4=
+
+Name: res/drawable-hdpi/pythonforandroid.png
+SHA1-Digest: tWngepPxHhMlvoUYCJquyVLl+wA=
+
+Name: res/layout/info_smsbomber.xml
+SHA1-Digest: prkW/Ik3o/R+qu54U57QXvGwg20=
+
+Name: res/layout/info_alogcat.xml
+SHA1-Digest: SDW2Yj0K2pRroOVUxBa6yQJgF6o=
+
+Name: res/layout/info_cryptonite.xml
+SHA1-Digest: 5EU/AUHfet9UJJD1Jf3KjZNqwrU=
+
+Name: res/layout/info_sslstrip.xml
+SHA1-Digest: fRv7JFpi3N+GeNsqyoCw69ZlsnU=
+
+Name: res/layout/info_kgbpeople.xml
+SHA1-Digest: 6Kzn49OnwqtrCk+/TvDAc/1qm30=
+
+Name: assets/gcc/gcc
+SHA1-Digest: iA89jDgfQxvJeu/u9clb+M1p4bI=
+
+Name: res/layout/info_arpspoof.xml
+SHA1-Digest: /QcWLaEUAYxsNn4Nm78ResdH6QA=
+
+Name: res/drawable-hdpi/orweb.png
+SHA1-Digest: iv9kXX/6l0Tx8KeqFrZRE4LgF3Q=
+
+Name: res/drawable-hdpi/wiglewifiwardriving.jpg
+SHA1-Digest: MSsiQmpeaep3vJBdZIn4wQ221JQ=
+
+Name: res/drawable-hdpi/blueremote.png
+SHA1-Digest: 6xKIOgeCLgyxitoQYZA2S3fDDUc=
+
+Name: res/layout/info_rootbrowser.xml
+SHA1-Digest: o/Rkq+m246YdckigXsRim0+0zoU=
+
+Name: res/drawable-hdpi/rootbrowser.png
+SHA1-Digest: xClINa3n4ZuRQvVQgTYt6z5c6j8=
+
+Name: assets/uagen/uagen
+SHA1-Digest: kI5Cg5jSNYUhwyN3RlGpXjCUGEw=
+
+Name: res/drawable-xhdpi/splash.png
+SHA1-Digest: F4Hz6xjE1eYr428q9hbr3cIC6qY=
+
+Name: res/drawable-hdpi/zipper.png
+SHA1-Digest: BqVrySQsNFgorG42eMGZezvd4EU=
+
+Name: res/layout/info_firebind.xml
+SHA1-Digest: AI5jPjAaTEo0x/8e/HLBcAjv3pk=
+
+Name: res/layout/info_sshtunnel.xml
+SHA1-Digest: T5v3UROaRVnMtcHajxfNiMG2DYo=
+
+Name: res/drawable-hdpi/usbcleaver.jpg
+SHA1-Digest: wooqKw+2FbVLcwIXvgN9UdS2JJk=
+
+Name: res/drawable-hdpi/fakegps.jpg
+SHA1-Digest: gsFlzQi8OuUVoeK0DaeydvCg54k=
+
+Name: res/layout/info_droidwall.xml
+SHA1-Digest: mujVhwlN3JhtV+eeoraYj46rarg=
+
+Name: res/drawable-hdpi/avira.png
+SHA1-Digest: 84ru7nWCIcNjDONQsQAEt7EqkQA=
+
+Name: res/drawable-mdpi/android_tools_pressed.png
+SHA1-Digest: 7d8enIYBRFBG1c7uU+wW8Fgf/dY=
+
+Name: res/layout/info_usbcleaver.xml
+SHA1-Digest: KVdRh8SE2gs3i2ffrjqp6l3jf+g=
+
+Name: res/layout/info_backnoya.xml
+SHA1-Digest: VLrQMvoPXxnM31AFZLuEMYmSIuk=
+
+Name: res/drawable-hdpi/intercepter.png
+SHA1-Digest: zxd4RwDOPbNjWmKKtqlw3Em5kxw=
+
+Name: res/drawable-hdpi/rom.png
+SHA1-Digest: YatCOatGP/bVKafxmcQSxIRV7X8=
+
+Name: res/drawable-xhdpi/about_pressed.png
+SHA1-Digest: MxWS3R/k3wdh09IdYYiGsI4BihM=
+
+Name: res/drawable-hdpi/sietebitwifipass.png
+SHA1-Digest: bU49FflrmHMbh5j1M7hw1SVjCa4=
+
+Name: res/layout/info_sqlninja.xml
+SHA1-Digest: AdgGCOgZrxJAdFkRixiDpA3A8QM=
+
+Name: assets/shorcuts_desktop/shorcuts_desktop
+SHA1-Digest: oPuNRPm/cWKuFYnOdKqUJsESPDM=
+
+Name: res/layout-normal/activity_main.xml
+SHA1-Digest: HekOt3NBMjRc5KJxUwTLBYslvJc=
+
+Name: res/layout/info_nmap.xml
+SHA1-Digest: ZvUZBTbX/Q1H4tezXSLPsblz+/E=
+
+Name: res/drawable-hdpi/androidkeepass.png
+SHA1-Digest: xBpMIwCPmmO7UjOxSMUvGE8MSKY=
+
+Name: res/drawable-hdpi/androphp.png
+SHA1-Digest: PW5g6T3kovaX7IDLnDxCxctBdPI=
+
+Name: res/drawable-xxhdpi/search.png
+SHA1-Digest: jrl177ScRMLD3gfgU2XZP9Z20QY=
+
+Name: res/drawable-xhdpi/search_pressed.png
+SHA1-Digest: Yejc3UkDo7lU64EH1eMPDIYFJb8=
+
+Name: res/drawable-hdpi/stripgguard.png
+SHA1-Digest: HwgISjTZK7253wKr/i7uknDaa/E=
+
+Name: res/drawable-hdpi/ipv6andmore.png
+SHA1-Digest: +QFvA7AHDZ2P7tMUeo5JB16plt4=
+
+Name: res/drawable-hdpi/peoplesearch.png
+SHA1-Digest: 1la9NagLFiwLQx61xDRpde8aHkQ=
+
+Name: res/layout/info_blacklist2.xml
+SHA1-Digest: 0HHHvyPubodlLbtU4/eA4zw0+7w=
+
+Name: res/layout/info_flu.xml
+SHA1-Digest: dFgnHwKk/TbRGtygVIDkiiNl+W8=
+
+Name: res/drawable-hdpi/droidsheepguard.png
+SHA1-Digest: XVZjtdpL0KKUnuV/Ur/ehHtU+VE=
+
+Name: res/drawable-mdpi/splash.png
+SHA1-Digest: Ee7bsb8y9nwLteHXqxnyQtQfHZI=
+
+Name: res/drawable-hdpi/proxydroid.png
+SHA1-Digest: ltnW1suU0sqrIdG47H5IIAEJL+E=
+
+Name: res/drawable-mdpi/paypal_boton_pressed.png
+SHA1-Digest: O4CeMoZ4WRyO25I/mCM8S1OdeiI=
+
+Name: res/drawable-mdpi/android_tools.png
+SHA1-Digest: KbvGjUeNsrID8Y68rJlxIWJhOUc=
+
+Name: res/layout/info_loggy.xml
+SHA1-Digest: CwaanbGUHxRYcyYKFdsgy7O/sDU=
+
+Name: res/drawable-hdpi/andosid.jpg
+SHA1-Digest: tMLq4oWQ/qc1zityrdYhmjZT6Lc=
+
+Name: res/layout/info_wifikey.xml
+SHA1-Digest: I92AlkvaltWfHZAA/5dpKDitqGE=
+
+Name: res/layout/info_iodine.xml
+SHA1-Digest: KY1PfNVH2dyvjd9ZURoyuQuCPow=
+
+Name: res/menu/main.xml
+SHA1-Digest: P25Qmt5dmabSGpEYAMcXQKNmlMI=
+
+Name: res/drawable-hdpi/antivirus.png
+SHA1-Digest: uTEKUMFuVQVBkJg7Ovf/fpldDak=
+
+Name: res/layout/info_tcpdump.xml
+SHA1-Digest: q9rUeDqElSgNmbMEqyhKsXA3Fds=
+
+Name: res/layout/info_ettercap.xml
+SHA1-Digest: 1W53fFnN365mlKiujMzxVFkZi8U=
+
+Name: res/drawable-xxhdpi/paypal_boton_pressed.png
+SHA1-Digest: O4CeMoZ4WRyO25I/mCM8S1OdeiI=
+
+Name: res/drawable-xhdpi/settings_pressed.png
+SHA1-Digest: pVBiQhsiZzYPLn15xP4/IWh3flo=
+
+Name: res/drawable-xhdpi/settings.png
+SHA1-Digest: oebxnP46YH1GxuZYoCgUdsHsDdM=
+
+Name: res/layout/info_piik.xml
+SHA1-Digest: uD60UvOAN9CK/AtkITcbEztxtaE=
+
+Name: res/drawable-ldpi/splash.png
+SHA1-Digest: Nh1lBEZOe6dxZPE7YNNx+NhWthI=
+
+Name: res/drawable-hdpi/liberadawifi.png
+SHA1-Digest: g9tU5+OZg0HRTlMuCOJVhYpmyRE=
+
+Name: res/drawable-hdpi/phpmysql.png
+SHA1-Digest: IDXRH6iEyOqfGPRVAyq4LJDCalk=
+
+Name: res/drawable-hdpi/adw.png
+SHA1-Digest: 8mQ1nup0KPKJWKhojkQZy9M6taU=
+
+Name: res/drawable-hdpi/wpspin.png
+SHA1-Digest: Ph1Kvc+ckbTu9PK+KGxaPrs2R7Q=
+
+Name: res/drawable-xxhdpi/about.png
+SHA1-Digest: SNOrN6VAGrR8XgCogO1aGJzR4nw=
+
+Name: res/layout/info_kstats.xml
+SHA1-Digest: GwY+pfKxZ2voOlJDFtTQWKUbarQ=
+
+Name: res/layout/info_python.xml
+SHA1-Digest: ZTC4JI0WbH+KhBVUcsK2HxEPeXA=
+
+Name: res/layout/listview_layout.xml
+SHA1-Digest: MdCMdPbi0seqRdMrlF33L/Vb2SA=
+
+Name: res/layout/info_airbase.xml
+SHA1-Digest: 0wn2ZHD3dSxdvEMWsx2hOoiY1bI=
+
+Name: res/layout/info_peframe.xml
+SHA1-Digest: f/eNheHD6AKPhS0k/kstdK9XFDU=
+
+Name: assets/peframe/peframe
+SHA1-Digest: wcwzX+W1ByMpgKOtblmqE05avE4=
+
+Name: res/layout/info_secutirykey.xml
+SHA1-Digest: soONrukpdZpVnPX2nRDtGJCTVSg=
+
+Name: res/drawable-hdpi/androidassistant.png
+SHA1-Digest: B/DIBsopemhLGm4FwlU/aAWjWnM=
+
+Name: res/layout/python_example.xml
+SHA1-Digest: ycuFcub78VMpgn2eEtCYi3h7cQI=
+
+Name: assets/python_libs1/python_libs1
+SHA1-Digest: Rq+OqGZKdBnMfq5mXzb8BIesR1k=
+
+Name: res/layout/info_mac2wepkey.xml
+SHA1-Digest: ual2s2rs9/UwQj2dxQ9o5foweoY=
+
+Name: res/drawable-hdpi/mercury.png
+SHA1-Digest: LdwTvmx/+SannvEJXI++0Q80b0k=
+
+Name: res/layout/info_undelete.xml
+SHA1-Digest: n3WgZEh3Gv0AEtyYoryK3QOsL4Q=
+
+Name: res/layout/info_ipv6.xml
+SHA1-Digest: nx8HaxJBf3QjHBHBqEJufzNF7Qk=
+
+Name: res/layout/info_andsmb.xml
+SHA1-Digest: SeyI/kaPEYcTGwqIgLkzYgaxKLs=
+
+Name: res/drawable-hdpi/jazztel.png
+SHA1-Digest: ugRtw9x50lZe0hybTYjU6XTfg1M=
+
+Name: res/drawable-xxhdpi/linux_tools_pressed.png
+SHA1-Digest: y3I7UZfgN1P3bN1BaN2jTP1oeG4=
+
+Name: res/layout/info_ghostsamba.xml
+SHA1-Digest: 23ox0YOu5uh7at7M1y0jdwH/SMA=
+
+Name: res/layout/splash.xml
+SHA1-Digest: JN6gak1M9MnHfLEeUSHYD2Glh18=
+
+Name: res/drawable-hdpi/aircrack.png
+SHA1-Digest: 8f+EqH/a5PfBNob6TitzgKcLIvE=
+
+Name: assets/bugtraq_spyder/bugtraq_spyder
+SHA1-Digest: YW8ZvGtFMLq+J8yoWis42cEE9Qw=
+
+Name: res/drawable-hdpi/exobelrouterkeygen.png
+SHA1-Digest: Oq7DSFL/Lh2L+gJgIX8Op04lWKQ=
+
+Name: res/layout/info_routerkeygen.xml
+SHA1-Digest: 7BF5rdf0WF6gwhflQ32UoIj8PhU=
+
+Name: res/drawable-hdpi/ghost2.png
+SHA1-Digest: bRB67kGDXJvjec9fj5Qk1UQ8GmM=
+
+Name: assets/bugback/bugback
+SHA1-Digest: jieOs7GNv3I5aPpb+F+MBOIiOf0=
+
+Name: res/drawable-hdpi/boton_search.xml
+SHA1-Digest: jdDduTDlrLs+hORbH04d1kLYVu4=
+
+Name: res/drawable-hdpi/os.png
+SHA1-Digest: uVazfMiUmD0VC3+u6I4dv0JLjZU=
+
+Name: res/layout/info_packetforge.xml
+SHA1-Digest: a1O2ZEvjx5nHU6QY0xvgqBoRkC4=
+
+Name: res/drawable-hdpi/droidwall.png
+SHA1-Digest: JkLeZ8tQwKtpx993q7FTfm7HlMQ=
+
+Name: res/layout/sorpresa.xml
+SHA1-Digest: KU4iOaaa8A2zFPxzAMsnk/kCJm4=
+
+Name: res/drawable-hdpi/pawserver.png
+SHA1-Digest: 9ToB5LnjOkbHPrFnUPiLlHDgvjc=
+
+Name: res/layout/info_fing.xml
+SHA1-Digest: fELnhNADJtsUVqJOFgV5XCAmsiM=
+
+Name: res/layout/info_udpflood.xml
+SHA1-Digest: Jn4yIWg+XxQV/Bykeco4TRrnpgk=
+
+Name: res/drawable-hdpi/connectsql.png
+SHA1-Digest: NrwF1HFNwY2bG2htCsFTHwISlAA=
+
+Name: res/layout/info_searchpeople.xml
+SHA1-Digest: 7B3ZkaEc7/APSIF9My5QWyw6na8=
+
+Name: res/drawable-hdpi/teamviewer.png
+SHA1-Digest: RBjPVKvxL5M1KjJqZBPlI1DxiR0=
+
+Name: res/layout/info_scriptlauncher.xml
+SHA1-Digest: C9wQFmbLeuaBtfg7+EvHQjN/Nm8=
+
+Name: res/drawable-hdpi/perl.png
+SHA1-Digest: 4YPepdXjmMJmvEHlF6y4R7A4+Zw=
+
+Name: res/drawable-hdpi/claveswifi.png
+SHA1-Digest: 5NYJmvENnqG1fTL38lHLVB8iFkE=
+
+Name: res/layout/info_taskbomb.xml
+SHA1-Digest: erilKCKqlFGmSLarnjytICx1/u0=
+
+Name: res/drawable-hdpi/tor.png
+SHA1-Digest: kxPT4pyyciMJTORBxfDgXrGY70E=
+
+Name: res/layout-xlarge/activity_main.xml
+SHA1-Digest: TCg2pBB6JAl7SBJBedqkAQVLcy0=
+
+Name: resources.arsc
+SHA1-Digest: 1F7+EoxbXVWeHPttEdGIaSFtFsI=
+
+Name: res/drawable-hdpi/proxybrowser.png
+SHA1-Digest: 7GN40PlFBohmjAF+VLF+NVjXdxg=
+
+Name: res/drawable-hdpi/opensignal.png
+SHA1-Digest: GDR66uApeJdh309rjLxjXPaDxV8=
+
+Name: res/layout/info_jetty.xml
+SHA1-Digest: HZJ0GZvjUeh4o+z+LxoJv2MfdC4=
+
+Name: res/layout/info_ghost.xml
+SHA1-Digest: vkhhr3j2HJlVA4cYXh+t5gahg1o=
+
+Name: res/layout/info_facesniff.xml
+SHA1-Digest: a28vT9U64qnu2KhCbU2KqQnqe40=
+
+Name: res/layout/info_mercury2.xml
+SHA1-Digest: qV/+qodDttV5V8C2Nqpyqel0RI8=
+
+Name: res/drawable-hdpi/ceroday.png
+SHA1-Digest: hZKJOvRFlPpGNMe7G7McTlg7rCk=
+
+Name: res/drawable-hdpi/wifianalizer.png
+SHA1-Digest: iSEjtuLKT5tdrtFs9OAZhuybxaI=
+
+Name: res/drawable-hdpi/mbsearch.png
+SHA1-Digest: s47kcRaoxDUNsmD7CaPHRBVmvOE=
+
+Name: res/layout/info_curl.xml
+SHA1-Digest: YFEQx3nYmikrzEVrLtSGaq7nMcI=
+
+Name: res/drawable-hdpi/linux_tools_pressed.png
+SHA1-Digest: QflF++8pSamlvj4w+XUWA0N/w9E=
+
+Name: assets/ruby2/ruby2
+SHA1-Digest: YIYoLb3bCCV2/7KExkZk0xyLXXg=
+
+Name: res/layout/info_llama.xml
+SHA1-Digest: l4LrWcHCchAqlblc27LHbxFn4cw=
+
+Name: assets/app_catalog/APP_CATALOG_Index.xml
+SHA1-Digest: 9OP1T+0ArR7ZnvT1kSrp3PzvISE=
+
+Name: res/drawable-hdpi/flu.png
+SHA1-Digest: rlYab8mlFOZmuGn2HKgZxCVtXjw=
+
+Name: res/drawable-xxhdpi/splash.png
+SHA1-Digest: F4Hz6xjE1eYr428q9hbr3cIC6qY=
+
+Name: res/drawable-hdpi/fing.png
+SHA1-Digest: JaZJZsXV5V31YhpzIoB8X9M+s70=
+
+Name: res/layout/info_avast.xml
+SHA1-Digest: 7RYMeEN3VY5tJ8tXU8t9pQgdgLY=
+
+Name: res/drawable-hdpi/about.png
+SHA1-Digest: dkPF19Z2SYC5+4KcdAQ+WcY3Qd0=
+
+Name: res/drawable-hdpi/firebind.png
+SHA1-Digest: vlf3rLQLb7oqY+qELp2SYP8RC1w=
+
+Name: res/layout/info_zanti.xml
+SHA1-Digest: udv/825XVRt57uzYFUPCTzi6rLM=
+
+Name: res/layout/info_wifikill.xml
+SHA1-Digest: /s12b5gHgHrwIPUQBiXteidbERs=
+
+Name: res/drawable-hdpi/zanti.jpg
+SHA1-Digest: U78+mo8teZGuWZjod2xJRnM/HoU=
+
+Name: res/layout/info_bugback.xml
+SHA1-Digest: gKXKpMGFgRvigNWAw6xZ/1Wv1Fc=
+
+Name: res/drawable-hdpi/kgbpeople.png
+SHA1-Digest: QlTdVVb+zYn4KR9kbCmO06Dmp44=
+
+Name: res/drawable-hdpi/splash.png
+SHA1-Digest: F9VSbqSkk0TgCQOmG9nVD9lPiUY=
+
+Name: res/drawable-hdpi/trasparent.png
+SHA1-Digest: RLAoSAsvcLolgdMgipGxg9B1Aao=
+
+Name: res/layout/info_airdroid.xml
+SHA1-Digest: el8v4lHySFLiKOeLiHP6AGo5+4w=
+
+Name: res/layout/info_teamviwer.xml
+SHA1-Digest: 0SNZD5/ZIMV2JS+zOez84Q8MVV4=
+
+Name: res/layout/info_fluclient.xml
+SHA1-Digest: dHraJqSrT1xYkEU0++m/L+FNkEY=
+
+Name: res/layout/info_mbsearch.xml
+SHA1-Digest: uHzfd1KVvDUAfGdmEacuK6lNYyU=
+
+Name: res/layout/info_shark.xml
+SHA1-Digest: fCY3+MvpF9PA7R/TxSEqGZAsGvs=
+
+Name: res/layout/info_exif.xml
+SHA1-Digest: f5EShLkBxQwyH6QcrPReOjuMj4Q=
+
+Name: res/drawable-hdpi/landroid.png
+SHA1-Digest: Ju4ZfZoXorqJh6qT5AbQJ4cOBrs=
+
+Name: res/layout/info_apg.xml
+SHA1-Digest: kFsNcH74g4DMshjXMRdFdCJSnjg=
+
+Name: res/drawable-hdpi/ghost.png
+SHA1-Digest: GeV8GY1SwdjB7HSTvenGFWwQHis=
+
+Name: res/layout/info_droidsniff.xml
+SHA1-Digest: dGohciJL0hzwBCweYvjLvLLKFgE=
+
+Name: res/layout/info_os.xml
+SHA1-Digest: G4pUmrFLUbmiCsjKOHXhN7uLMlI=
+
+Name: res/layout/info_routerbruteforce.xml
+SHA1-Digest: qDXyoitQbfvfYYjHrES4aa4QdhU=
+
+Name: res/drawable-hdpi/adminpanel.png
+SHA1-Digest: dH3ynma0dr9CKvX8Ey5MQ12xeJ0=
+
+Name: res/drawable-hdpi/apg.png
+SHA1-Digest: j7JIl9SdA8i/hyyUc6a8nnpaw3U=
+
+Name: res/layout/info_spt.xml
+SHA1-Digest: 3FHw5giRiMpAZzgRYEdeVaYXPQY=
+
+Name: res/drawable-hdpi/noip.png
+SHA1-Digest: scvdsgG2+NfJMUvNT+0bJZglEkE=
+
+Name: res/layout/info_ipchecker.xml
+SHA1-Digest: 354DpLjw31AC5e5afuc57uqOP9E=
+
+Name: res/drawable-mdpi/about_pressed.png
+SHA1-Digest: MxWS3R/k3wdh09IdYYiGsI4BihM=
+
+Name: res/drawable-mdpi/linux_tools.png
+SHA1-Digest: 68GEkCOJpwYUV+EIfAik3J79Md4=
+
+Name: res/drawable-hdpi/sqlcipher.png
+SHA1-Digest: xXu2iYGalK8Neyt3+UKRNhpwCEQ=
+
+Name: res/layout/info_archidroid.xml
+SHA1-Digest: Ph9hA1DABzHka62WiukPRmPoGMQ=
+
+Name: assets/git/git
+SHA1-Digest: 3uDAhEKiZxY3lc3kuW/btSk15S8=
+
+Name: res/drawable-hdpi/zonerantivirus.png
+SHA1-Digest: M83C/VMQjiOU1A+nWjG6QrmOzKA=
+
+Name: res/drawable-hdpi/ghost1.png
+SHA1-Digest: O4wkxLaAxq1uYpNJH904xtGoQ0Q=
+
+Name: res/layout/about.xml
+SHA1-Digest: s8FrU3fH6z00JKLZJi4gih+kYkk=
+
+Name: res/layout/info_anoniemail.xml
+SHA1-Digest: iaw0+UM/S5gJPJwUHhoF+vdpZG0=
+
+Name: res/drawable-hdpi/settings_pressed.png
+SHA1-Digest: 2ogvYqI7zYh6DwWnBGrSIRdjBCE=
+
+Name: res/drawable-xxhdpi/about_pressed.png
+SHA1-Digest: MxWS3R/k3wdh09IdYYiGsI4BihM=
+
+Name: res/layout/info_wifileaks.xml
+SHA1-Digest: x+iwpn5ojIfXOy+P10xZgOXhP8o=
+
+Name: res/drawable-hdpi/busybox.png
+SHA1-Digest: Ct98AZOjKXMNa592vKQEl02uv1E=
+
+Name: res/drawable-hdpi/netcat.png
+SHA1-Digest: ikkFA+ifkN2XY5x/jkKo3OuyicE=
+
+Name: res/layout/info_hashdroid.xml
+SHA1-Digest: twilHr6XjM71FKNH0aDvoh+pYro=
+
+Name: res/layout/info_airtun.xml
+SHA1-Digest: v2D7QmPx9G48j8Jf+8KpYRGNiY0=
+
+Name: res/drawable-hdpi/sshtunel.png
+SHA1-Digest: mPDb2+19cF5y3dQ7enjHrqyQCXk=
+
+Name: res/layout/info_networkdiscover.xml
+SHA1-Digest: 4n8RPOAXZnLuyCVV7T7+tZSV4dQ=
+
+Name: res/layout/info_wifianalizer.xml
+SHA1-Digest: 6h2FX8sJRNY7cmWzTDxYdJa0m58=
+
+Name: res/drawable-hdpi/wirelesstether.png
+SHA1-Digest: qtMdmLB/eynebsvJ21P/lqUVNA8=
+
+Name: assets/tcpdump/tcpdump
+SHA1-Digest: f6vTNMClJrBTz2NJhsS3i6ikX1Q=
+
+Name: assets/shorcuts_desktop_off/shorcuts_desktop_off
+SHA1-Digest: XyMeAAHh5PyGa7wGzYLl1nJIT54=
+
+Name: assets/fonts/Galant5.ttf
+SHA1-Digest: x6QvwfqLDOFGbJDUXELKcx8erPQ=
+
+Name: res/layout/info_ofs.xml
+SHA1-Digest: x/ZQs/gy9VYKPMvj6WQmu/SBzes=
+
+Name: res/drawable-hdpi/webkey.jpg
+SHA1-Digest: 99eCDwHbI6AKi2qbaYqReDUkfg8=
+
+Name: res/layout/info_airserv.xml
+SHA1-Digest: KqaJwH/WQhHSkAOtd5krLUBMxi8=
+
+Name: res/layout/info_smsretaliator.xml
+SHA1-Digest: 3WyJ48rtLNZlTFreiY7WMeRT2Ew=
+
+Name: res/drawable-mdpi/ic_launcher.png
+SHA1-Digest: r+Wt3DhjRH8DhO/NvAw38Mns3is=
+
+Name: res/drawable-hdpi/smsbomber.png
+SHA1-Digest: wFtLsbOCeGLJrofqV1J4le96YZ0=
+
+Name: res/layout/info_ndiff.xml
+SHA1-Digest: Ht4vVtCYpo1da+gWyrcFWX910fg=
+
+Name: res/drawable-hdpi/networkportdatabase.png
+SHA1-Digest: 908gyi2Wr7zbP1X6eBdlFQ7Ygq0=
+
+Name: res/layout/info_connectsql.xml
+SHA1-Digest: jIBOj8h7mHGO+vIp1vp0POn7jN4=
+
+Name: res/drawable-xxhdpi/android_tools.png
+SHA1-Digest: KbvGjUeNsrID8Y68rJlxIWJhOUc=
+
+Name: res/drawable-hdpi/droidsniff.png
+SHA1-Digest: cCv50uiT8R6mB68Te2TTbC+9+mM=
+
+Name: res/drawable-hdpi/about_android.png
+SHA1-Digest: nq/xkdAblhwT1kO9DhxkpSxSmqo=
+
+Name: res/drawable-hdpi/sorpresa.png
+SHA1-Digest: rXn4/W5QIKT3cS2PGriu8fL+IJ0=
+
+Name: assets/suite_aircrack/suite_aircrack
+SHA1-Digest: Zd6YLvnGYYja3N6GMhy2NA2yi2Q=
+
+Name: res/layout/info_wibr.xml
+SHA1-Digest: ouFYQyfjPGwlEaGMtzp1fRt0G5I=
+
+Name: res/drawable-hdpi/airdroid.png
+SHA1-Digest: +X526t/4mBNRk7bR9GuWtVWdMPo=
+

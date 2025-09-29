@@ -1,0 +1,19 @@
+#!/system/bin/sh
+
+
+mkdir /data/data/com.bugtroid/tools/
+mkdir /data/data/com.bugtroid/tools/flood
+wget http://www.bugtraq-team.com:6013/android/linux/flood/udpflood.pl -O /data/data/com.bugtroid/tools/flood/udpflood.pl
+chmod 777 /data/data/com.bugtroid/tools
+chmod 777 /data/data/com.bugtroid/tools/flood 
+chmod 777 /data/data/com.bugtroid/tools/flood/udpflood.pl
+rm /data/data/com.bugtroid/udpflood
+rm /sdcard/Download/udpflood
+
+if [ -f /data/data/com.bugtroid/tools/flood/udpflood.pl ];
+then
+    touch /data/data/com.bugtroid/.udpflood
+	
+else
+   echo "No instalado."
+fi

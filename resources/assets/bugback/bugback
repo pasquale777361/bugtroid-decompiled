@@ -1,0 +1,21 @@
+#!/system/bin/sh
+
+mkdir /data/data/com.bugtroid/tools/
+mkdir /data/data/com.bugtroid/tools/remote
+mkdir /data/data/com.bugtroid/tools/remote/backdoors
+wget http://www.bugtraq-team.com:6013/android/linux/remote/backdoors/bugback.pl -O /data/data/com.bugtroid/tools/remote/backdoors/bugback.pl
+chmod 777 /data/data/com.bugtroid/tools
+chmod 777 /data/data/com.bugtroid/tools/remote 
+chmod 777 /data/data/com.bugtroid/tools/remote/backdoors
+chmod 777 /data/data/com.bugtroid/tools/remote/backdoors/bugback.pl
+rm /sdcard/Download/bugback
+rm /data/data/com.bugtroid/bugback
+
+if [ -f /data/data/com.bugtroid/tools/remote/backdoors/bugback.pl ];
+then
+
+    touch /data/data/com.bugtroid/.bugback
+
+else
+   echo "No instalado."
+fi

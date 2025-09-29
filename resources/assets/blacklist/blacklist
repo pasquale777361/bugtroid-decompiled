@@ -1,0 +1,21 @@
+#!/system/bin/sh
+
+mkdir /data/data/com.bugtroid/tools/
+mkdir /data/data/com.bugtroid/tools/security
+mkdir /data/data/com.bugtroid/tools/security/blacklist
+wget http://www.bugtraq-team.com:6013/android/linux/security/blacklist/blacklist.sh -O /data/data/com.bugtroid/tools/security/blacklist/blacklist.sh
+chmod 777 /data/data/com.bugtroid/tools
+chmod 777 /data/data/com.bugtroid/tools/security 
+chmod 777 /data/data/com.bugtroid/tools/security/blacklist
+chmod 777 /data/data/com.bugtroid/tools/security/blacklist/blacklist.sh
+rm /sdcard/Download/blacklist
+rm /data/data/com.bugtroid/blacklist
+
+if [ -f /data/data/com.bugtroid/tools/security/blacklist/blacklist.sh ];
+then
+
+    touch /data/data/com.bugtroid/.blacklist
+
+else
+   echo "No instalado."
+fi

@@ -1,0 +1,29 @@
+#!/system/bin/sh
+
+
+mkdir /data/data/com.bugtroid/tools/
+mkdir /data/data/com.bugtroid/tools/sniffers
+wget http://www.bugtraq-team.com:6013/android/linux/sniffers/rtmpdump.zip -O /data/data/com.bugtroid/tools/sniffers/rtmpdump.zip
+cd /data/data/com.bugtroid/tools/sniffers
+unzip /data/data/com.bugtroid/tools/sniffers/rtmpdump.zip
+rm /data/data/com.bugtroid/tools/sniffers/rtmpdump.zip
+mount -o remount,rw -t yaffs2 /dev/block/mtdblock7 /system
+cp /data/data/com.bugtroid/tools/sniffers/rtmpdump/xbin/rtmpdump /system/bin/
+chmod 0755 /system/bin/rtmpdump
+chmod 777 /data/data/com.bugtroid/tools/
+chmod 777 /data/data/com.bugtroid/tools/sniffers
+chmod 777 /data/data/com.bugtroid/tools/sniffers/rtmpdump
+chmod 777 /data/data/com.bugtroid/tools/sniffers/rtmpdump/*
+mount -o remount,ro -t yaffs2 /dev/block/mtdblock7 /system
+rm /data/data/com.bugtroid/rtmpdump
+rm /sdcard/Download/rtmpdump
+#rm /data/data/com.bugtroid/tools/sniffers/rtmpdump.zip
+
+
+if [ -f /system/bin/rtmpdump ];
+then
+    touch /data/data/com.bugtroid/.rtmpdump
+	
+else
+   echo "No instalado."
+fi

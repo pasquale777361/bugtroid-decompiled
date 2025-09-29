@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.Black" parent="@style/Theme.Black">
+    </style>
+    <style name="standard_layout" parent="@style/Theme.Black">
+        <item name="android:background">@drawable/background_bluech</item>
+        <item name="android:cacheColorHint">@android:color/transparent</item>
+    </style>
+</resources>

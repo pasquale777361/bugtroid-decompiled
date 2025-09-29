@@ -1,0 +1,35 @@
+#!/system/bin/sh
+
+mkdir /data/data/com.bugtroid/tools/
+mkdir /data/data/com.bugtroid/tools/web
+wget http://www.bugtraq-team.com:6013/android/linux/web/iodine_4_android.zip -O /data/data/com.bugtroid/tools/web/iodine_4_android.zip
+cd /data/data/com.bugtroid/tools/web
+unzip /data/data/com.bugtroid/tools/web/iodine_4_android.zip
+
+chmod 777 /data/data/com.bugtroid/tools
+chmod 777 /data/data/com.bugtroid/tools/web 
+chmod 777 /data/data/com.bugtroid/tools/web/iodine_4_android
+chmod 777 /data/data/com.bugtroid/tools/web/iodine_4_android/*
+
+
+rm /sdcard/Download/iodine
+rm /data/data/com.bugtroid/iodine
+rm /data/data/com.bugtroid/tools/web/iodine_4_android.zip
+
+mount -o remount,rw -t yaffs2 /dev/block/mtdblock7 /system
+rm /data/data/com.bugtroid/tools/web/iodine_4_android/t.sh
+cp /data/data/com.bugtroid/tools/web/iodine_4_android/* /system/bin/
+chmod 0755 /system/bin/iodine
+mount -o remount,ro -t yaffs2 /dev/block/mtdblock7 /system
+
+
+
+if [ -d /data/data/com.bugtroid/tools/web/iodine_4_android ];
+then
+
+    touch /data/data/com.bugtroid/.iodine
+
+else
+   echo "No instalado."
+fi
+

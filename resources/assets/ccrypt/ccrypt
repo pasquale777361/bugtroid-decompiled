@@ -1,0 +1,31 @@
+#!/system/bin/sh
+
+mkdir /data/data/com.bugtroid/tools/
+mkdir /data/data/com.bugtroid/tools/crypto
+wget http://www.bugtraq-team.com:6013/android/linux/crypt/ccrypt.zip -O /data/data/com.bugtroid/tools/crypto/ccrypt.zip
+cd /data/data/com.bugtroid/tools/crypto
+unzip /data/data/com.bugtroid/tools/crypto/ccrypt.zip
+chmod 777 /data/data/com.bugtroid/tools/
+chmod 777 /data/data/com.bugtroid/tools/crypto 
+chmod 777 /data/data/com.bugtroid/tools/crypto/ccrypt
+rm /data/data/com.bugtroid/tools/crypto/ccrypt.zip
+rm /data/data/com.bugtroid/ccrypt
+rm /sdcard/Download/ccrypt
+
+cd /data/data/com.bugtroid/tools/crypto/ccrypt/xbin/
+mount -o remount,rw -t yaffs2 /dev/block/mtdblock7 /system
+cp /data/data/com.bugtroid/tools/crypto/ccrypt/xbin/* /system/bin/
+chmod 0755 /system/bin/ccrypt
+chmod 0755 /system/bin/ccguess
+mount -o remount,ro -t yaffs2 /dev/block/mtdblock7 /system
+
+
+
+if [ -d /data/data/com.bugtroid/tools/crypto/ccrypt ];
+then
+
+    touch /data/data/com.bugtroid/.ccrypt
+
+else
+   echo "No instalado."
+fi

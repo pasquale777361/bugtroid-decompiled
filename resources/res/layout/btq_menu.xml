@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:ads="http://schemas.android.com/apk/lib/com.google.ads" android:orientation="horizontal" android:padding="5dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+    <LinearLayout android:id="@+id/thumbnail" android:padding="3dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="5dp" android:layout_alignParentLeft="true">
+        <ImageView android:id="@+id/list_image" android:layout_width="50dp" android:layout_height="50dp" android:src="@drawable/ic_launcher"/>
+    </LinearLayout>
+    <TextView android:textSize="20dp" android:textColor="#ffffff" android:id="@+id/spyder" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_toRightOf="@+id/thumbnail" android:layout_alignTop="@+id/thumbnail"/>
+    <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/fecha" android:layout_alignParentRight="true" android:layout_centerVertical="true"/>
+</RelativeLayout>

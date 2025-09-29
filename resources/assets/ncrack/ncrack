@@ -1,0 +1,32 @@
+#!/system/bin/sh
+
+
+
+mkdir /data/data/com.bugtroid/tools
+mkdir /data/data/com.bugtroid/tools/brute
+wget http://www.bugtraq-team.com:6013/android/linux/brute/ncrack.zip -O /data/data/com.bugtroid/tools/brute/ncrack.zip
+cd /data/data/com.bugtroid/tools/brute
+unzip /data/data/com.bugtroid/tools/brute/ncrack.zip
+mount -o remount,rw -t yaffs2 /dev/block/mtdblock7 /system
+cp /data/data/com.bugtroid/tools/brute/ncrack/system/xbin/ncrack /system/bin/
+chmod 0755 /system/bin/ncrack
+chmod 777 /data/data/com.bugtroid/tools/
+chmod 777 /data/data/com.bugtroid/tools/brute
+chmod 777 /data/data/com.bugtroid/tools/brute/ncrack
+chmod 777 /data/data/com.bugtroid/tools/brute/ncrack/*
+cp -R /data/data/com.bugtroid/tools/brute/ncrack/ /sdcard/
+mount -o remount,ro -t yaffs2 /dev/block/mtdblock7 /system
+rm /data/data/com.bugtroid/ncrack
+rm /sdcard/Download/ncrack
+rm /data/data/com.bugtroid/tools/brute/ncrack.zip
+
+
+
+
+if [ -f /system/bin/ncrack ];
+then
+    touch /data/data/com.bugtroid/.ncrack
+	
+else
+   echo "No instalado."
+fi

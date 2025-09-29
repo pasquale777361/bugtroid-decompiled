@@ -1,0 +1,35 @@
+#!/system/bin/sh
+
+
+#Mirar el usuario
+adwusuario=`ls -l /data/data/org.adw.launcher/databases/launcher.db | awk '{print $2}'`
+
+#Copia
+cp -p /data/data/org.adw.launcher/databases/launcher.db /data/data/org.adw.launcher/databases/launcher.db.bck
+rm /data/data/org.adw.launcher/databases/launcher.db
+
+cp -p /sdcard/Download/launcher.db /data/data/org.adw.launcher/databases/
+chown "$adwusuario":"$adwusuario" /data/data/org.adw.launcher/databases/launcher.db
+chmod 660 /data/data/org.adw.launcher/databases/launcher.db
+
+cp -p /data/data/org.adw.launcher/shared_prefs/APP_CATALOG_Index.xml /data/data/org.adw.launcher/shared_prefs/APP_CATALOG_Index.xml.bck
+
+cp -p /sdcard/Download/APP_CATALOG_Index.xml /data/data/org.adw.launcher/shared_prefs/
+chown "$adwusuario":"$adwusuario" /data/data/org.adw.launcher/shared_prefs/APP_CATALOG_Index.xml
+chmod 660 /data/data/org.adw.launcher/shared_prefs/APP_CATALOG_Index.xml
+
+cp -p /data/data/org.adw.launcher/shared_prefs/APP_CATALOG_1.xml /data/data/org.adw.launcher/shared_prefs/APP_CATALOG_1.xml.bck
+
+cp -p /sdcard/Download/APP_CATALOG_1.xml /data/data/org.adw.launcher/shared_prefs/
+chown "$adwusuario":"$adwusuario" /data/data/org.adw.launcher/shared_prefs/APP_CATALOG_1.xml
+chmod 660 /data/data/org.adw.launcher/shared_prefs/APP_CATALOG_1.xml
+
+#reiniciar proceso
+pkill org.adw.launcher
+
+#borrar tmp
+rm /sdcard/Download/APP_CATALOG_1.xml
+rm /sdcard/Download/APP_CATALOG_Index.xml
+rm /sdcard/Download/launcher.db
+rm /data/data/com.bugtroid/shorcuts_desktop
+rm /sdcard/Download/shorcuts_desktop

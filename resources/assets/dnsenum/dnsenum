@@ -1,0 +1,20 @@
+#!/system/bin/sh
+
+
+mkdir /data/data/com.bugtroid/tools/
+mkdir /data/data/com.bugtroid/tools/web 
+wget http://www.bugtraq-team.com:6013/android/linux/web/dnsenum.pl -O /data/data/com.bugtroid/tools/web/dnsenum.pl
+chmod 777 /data/data/com.bugtroid/tools
+chmod 777 /data/data/com.bugtroid/tools/web 
+chmod 777 /data/data/com.bugtroid/tools/web/dnsenum.pl
+rm /sdcard/Download/dnsenum
+rm /data/data/com.bugtroid/dnsenum
+
+
+if [ -f /data/data/com.bugtroid/tools/web/dnsenum.pl ];
+then
+    touch /data/data/com.bugtroid/.dnsenum
+
+else
+   echo "No instalado."
+fi

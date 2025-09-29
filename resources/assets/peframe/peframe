@@ -1,0 +1,23 @@
+#!/system/bin/sh
+
+
+mkdir /data/data/com.bugtroid/tools/
+mkdir /data/data/com.bugtroid/tools/forensics
+wget http://www.bugtraq-team.com:6013/android/linux/forensics/peframe.zip -O /data/data/com.bugtroid/tools/forensics/peframe.zip
+cd /data/data/com.bugtroid/tools/forensics/
+unzip /data/data/com.bugtroid/tools/forensics/peframe.zip
+chmod 777 /data/data/com.bugtroid/tools
+chmod 777 /data/data/com.bugtroid/tools/forensics 
+chmod 777 /data/data/com.bugtroid/tools/forensics/peframe
+chmod 777 /data/data/com.bugtroid/tools/forensics/peframe/*
+rm /data/data/com.bugtroid/tools/forensics/peframe.zip
+rm /sdcard/Download/peframe
+rm /data/data/com.bugtroid/peframe
+
+if [ -f /data/data/com.bugtroid/tools/forensics/peframe/peframe.py ];
+then
+    touch /data/data/com.bugtroid/.peframe
+	
+else
+   echo "No instalado."
+fi

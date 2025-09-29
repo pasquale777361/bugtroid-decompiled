@@ -1,0 +1,24 @@
+#!/system/bin/sh
+
+mkdir /data/data/com.bugtroid/tools/
+mkdir /data/data/com.bugtroid/tools/web
+wget http://www.bugtraq-team.com:6013/android/linux/web/bugtraq_spyder.zip -O /data/data/com.bugtroid/tools/web/bugtraq_spyder.zip
+cd /data/data/com.bugtroid/tools/web/
+unzip /data/data/com.bugtroid/tools/web/bugtraq_spyder.zip
+chmod 777 /data/data/com.bugtroid/tools
+chmod 777 /data/data/com.bugtroid/tools/web 
+chmod 777 /data/data/com.bugtroid/tools/web/bugtraq_spyder
+chmod 777 /data/data/com.bugtroid/tools/web/bugtraq_spyder/*
+rm /sdcard/Download/bugtraq_spyder
+rm /data/data/com.bugtroid/bugtraq_spyder
+rm /data/data/com.bugtroid/tools/web/bugtraq_spyder.zip
+
+
+if [ -f /data/data/com.bugtroid/tools/web/bugtraq_spyder/spyder.pl ];
+then
+
+    touch /data/data/com.bugtroid/.bugtraq_spyder
+
+else
+   echo "No instalado."
+fi

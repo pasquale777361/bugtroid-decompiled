@@ -1,0 +1,27 @@
+#!/system/bin/sh
+
+
+
+#Mirar el usuario
+connectbotusuario=`ls -l /data/data/org.connectbot/databases/webview.db | awk '{print $2}'`
+
+#Copia
+cp /data/data/org.connectbot/databases/hosts /data/data/org.connectbot/databases/hosts.bck
+rm /data/data/org.connectbot/databases/hosts
+
+cp  /sdcard/Download/hosts /data/data/org.connectbot/databases/
+chown "$connectbotusuario":"$connectbotusuario" /data/data/org.connectbot/databases/hosts
+chmod 660 /data/data/org.connectbot/databases/hosts
+
+
+
+
+
+#reiniciar proceso
+pkill org.connectbot
+
+#borrar tmp
+
+rm /sdcard/Download/hosts
+rm /sdcard/Download/db_on
+rm /data/data/com.bugtroid/db_on

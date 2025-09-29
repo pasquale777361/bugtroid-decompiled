@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android">
+    <PreferenceCategory android:title="Appearance" android:key="first_category">
+        <CheckBoxPreference android:title="Set Wallpaper" android:key="set_wallpaper" android:summary="On/Off Bugtroid Wallpaper" android:defaultValue="false"/>
+    </PreferenceCategory>
+    <PreferenceCategory android:title="Menu" android:key="first_category">
+        <CheckBoxPreference android:title="Tools Shorcuts Desktop" android:key="tool_shurcuts" android:summary="Enable/Disable" android:defaultValue="false"/>
+        <CheckBoxPreference android:title="Tools Shorcuts Console" android:key="connectbot_shurcuts" android:summary="Enable/Disable" android:defaultValue="false"/>
+    </PreferenceCategory>
+    <PreferenceCategory android:title="Requeriments" android:key="second_category">
+        <Preference android:title="BusyBox" android:key="busybox_install" android:summary="BusyBox installer" android:defaultValue="true"/>
+        <Preference android:title="ConnectBot" android:key="bot_install" android:summary="ConnectBot installer" android:defaultValue="true"/>
+        <Preference android:title="ADW Lanucher" android:key="adw_install" android:summary="ADW Lanucher installer" android:defaultValue="true"/>
+        <Preference android:title="Status requeriments" android:key="status_req" android:summary="Status installations" android:defaultValue="true"/>
+    </PreferenceCategory>
+    <PreferenceCategory android:title="Interpreters" android:key="second_category">
+        <Preference android:title="Perl" android:key="perl" android:summary="Perl installer" android:defaultValue="true"/>
+        <Preference android:title="Python" android:key="python" android:summary="Python installer" android:defaultValue="true"/>
+        <Preference android:title="Ruby" android:key="ruby" android:summary="Ruby installer" android:defaultValue="true"/>
+        <Preference android:title="PHP+Mysql" android:key="phpmysql" android:summary="PHP+Mysql installer" android:defaultValue="true"/>
+    </PreferenceCategory>
+</PreferenceScreen>

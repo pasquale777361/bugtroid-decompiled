@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:ads="http://schemas.android.com/apk/lib/com.google.ads" android:orientation="vertical" android:background="@drawable/background_bluech" android:layout_width="match_parent" android:layout_height="match_parent">
+    <EditText android:id="@+id/EditText08" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Search tool"/>
+    <ListView android:id="@+id/ListView08" android:clickable="true" android:layout_width="match_parent" android:layout_height="wrap_content" android:divider="#ffffff" android:dividerHeight="1px"/>
+</LinearLayout>

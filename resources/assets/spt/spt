@@ -1,0 +1,45 @@
+#!/system/bin/sh
+
+
+
+   
+        #Descarga
+        wget http://www.bugtraq-team.com:6013/android/androphp/sptbbdd.zip -O /data/data/com.ayansoft.androphp/sptbbdd.zip
+        wget http://www.bugtraq-team.com:6013/android/androphp/spt.zip -O /data/data/com.ayansoft.androphp/spt.zip
+
+#Mirar el usuario
+
+
+#copiamos
+cd /data/data/com.ayansoft.androphp/
+chmod 777 /data/data/com.ayansoft.androphp/spt.zip
+unzip -o spt.zip
+
+#cp -r /data/data/com.ayansoft.androphp/spt /sdcard/www/spt
+
+
+
+#rm /data/data/com.ayansoft.androphp/spt.zip
+#rm /sdcard/www/spt.zip
+
+#copiamos la BBDD
+#cp /data/data/com.ayansoft.androphp/sptbbdd.zip /data/data/com.ayansoft.androphp/mysql/data/sptbbdd.zip
+#cd /data/data/com.ayansoft.androphp/mysql/data
+#chmod 777 sptbbdd.zip
+#unzip sptbbdd.zip
+#rm sptbbdd.zip
+#rm /data/data/com.ayansoft.androphp/sptbbdd.zip
+
+if [ -d /sdcard/www/spt ];
+then
+
+    touch /data/data/com.bugtroid/.spt
+
+else
+   echo "No instalado."
+fi
+
+
+rm /data/data/com.bugtroid/spt
+rm /sdcard/Download/spt
+

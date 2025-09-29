@@ -1,0 +1,20 @@
+#!/system/bin/sh
+
+wget http://www.bugtraq-team.com:6013/android/interpretes/ruby/ruby.zip -O /data/data/com.bugtroid/ruby.zip
+chmod 777 /data/data/com.bugtroid/ruby.zip
+cd /data/data/com.bugtroid/
+unzip -o ruby.zip
+chmod 777 /data/data/com.bugtroid/install.sh
+chmod 777 /data/data/com.bugtroid/irbapp.apk
+chmod 777 /data/data/com.bugtroid/cruby
+./install.sh
+rm /data/data/com.bugtroid/ruby2
+rm /data/data/com.bugtroid/ruby.zip
+rm /data/data/com.bugtroid/README
+rm /data/data/com.bugtroid/cruby
+rm /data/data/com.bugtroid/install.sh
+rm /data/data/com.bugtroid/irbapp.apk
+rm /data/data/com.bugtroid/ruby.tar
+rm /data/data/com.bugtroid/ruby
+rm /data/data/com.bugtroid/tmp
+rm /sdcard/Download/ruby2

@@ -1,0 +1,22 @@
+#!/system/bin/sh
+
+
+mkdir /data/data/com.bugtroid/tools/
+mkdir /data/data/com.bugtroid/tools/pentesting
+mkdir /data/data/com.bugtroid/tools/pentesting/cisco
+wget http://www.bugtraq-team.com:6013/android/linux/pentesting/cisco/cge.pl -O /data/data/com.bugtroid/tools/pentesting/cisco/cge.pl
+chmod 777 /data/data/com.bugtroid/tools
+chmod 777 /data/data/com.bugtroid/tools/pentesting 
+chmod 777 /data/data/com.bugtroid/tools/pentesting/cisco/
+chmod 777 /data/data/com.bugtroid/tools/pentesting/cisco/cge.pl
+rm /data/data/com.bugtroid/cge
+rm /sdcard/Download/cge
+
+if [ -f /data/data/com.bugtroid/tools/pentesting/cisco/cge.pl ];
+then
+
+    touch /data/data/com.bugtroid/.cge
+
+else
+   echo "No instalado."
+fi

@@ -1,0 +1,34 @@
+#!/system/bin/sh
+
+
+
+mkdir /data/data/com.bugtroid/tools
+mkdir /data/data/com.bugtroid/tools/brute
+wget http://www.bugtraq-team.com:6013/android/linux/brute/john.zip -O /data/data/com.bugtroid/tools/brute/john.zip
+cd /data/data/com.bugtroid/tools/brute
+unzip /data/data/com.bugtroid/tools/brute/john.zip
+mount -o remount,rw -t yaffs2 /dev/block/mtdblock7 /system
+
+cd /data/data/com.bugtroid/tools/brute/john/system
+cp /data/data/com.bugtroid/tools/brute/john/system/john /system/bin/
+chmod 0755 /system/bin/john
+chmod 777 /data/data/com.bugtroid/tools/
+chmod 777 /data/data/com.bugtroid/tools/brute
+chmod 777 /data/data/com.bugtroid/tools/brute/john
+chmod 777 /data/data/com.bugtroid/tools/brute/john/*
+chmod 777 /data/data/com.bugtroid/tools/brute/john/system/*
+chmod 777 /data/data/com.bugtroid/tools/brute/john/user/*
+
+#cd /data/data/com.bugtroid/tools/brute/john/
+#cp -R user/ /data/data/com.bugtroid/tools/brute/john/
+mount -o remount,ro -t yaffs2 /dev/block/mtdblock7 /system
+rm /data/data/com.bugtroid/john
+rm /data/data/com.bugtroid/tools/brute/john.zip
+
+if [ -f /system/bin/john ];
+then
+    touch /data/data/com.bugtroid/.john
+	
+else
+   echo "No instalado."
+fi

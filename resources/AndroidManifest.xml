@@ -1,0 +1,1472 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" android:versionCode="6" android:versionName="5.0.1" package="com.bugtroid">
+    <uses-permission android:name="android.permission.INTERNET"/>
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE"/>
+    <uses-permission android:name="android.permission.WRITE_INTERNAL_STORAGE"/>
+    <uses-permission android:name="android.permission.SET_WALLPAPER"/>
+    <uses-permission android:name="com.android.vending.CHECK_LICENSE"/>
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
+    <supports-screens android:anyDensity="true" android:smallScreens="true" android:normalScreens="true" android:largeScreens="true" android:xlargeScreens="true"/>
+    <uses-sdk android:minSdkVersion="8" android:targetSdkVersion="17"/>
+    <application android:label="@string/app_name" android:icon="@drawable/ic_launcher" android:allowBackup="true">
+        <activity android:name="com.google.ads.AdActivity" android:configChanges="smallestScreenSize|screenSize|uiMode|screenLayout|orientation|keyboardHidden|keyboard"/>
+        <activity android:label="@string/app_name" android:name="com.bugtroid.licencia" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_name" android:name="com.bugtroid.MainActivity" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.MAINACTIVITY"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_name" android:name="com.bugtroid.main_bugtraq" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN_BUGTRAQ"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="Android Pentesting/Forensics" android:name="com.bugtroid.menu_bugtraq" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.MENU_BUGTRAQ"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="Anonymity" android:name="com.bugtroid.anonimato" android:screenOrientation="portrait" android:windowSoftInputMode="stateHidden">
+            <intent-filter>
+                <action android:name="android.intent.action.ANONIMATO"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="802.11" android:name="com.bugtroid.wireless" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.WIRELESS"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="Brute Force" android:name="com.bugtroid.bruteforce" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.BRUTEFORCE"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="Crypto" android:name="com.bugtroid.crypto" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.CRYPTO"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="Ddos" android:name="com.bugtroid.ddos" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.DDOS"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="Forensics" android:name="com.bugtroid.forense" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.FORENSE"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="Networking" android:name="com.bugtroid.Networking" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.NETWORKING"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="Pentesting" android:name="com.bugtroid.Pentesting" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.PENTESTING"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="People Search" android:name="com.bugtroid.People_search" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.PEOPLE_SEARCH"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="Remote" android:name="com.bugtroid.Remote" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.REMOTE"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="Scripting" android:name="com.bugtroid.Scripting" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.SCRIPTING"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="Security" android:name="com.bugtroid.Security" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.SECURITY"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="Sniffers" android:name="com.bugtroid.Sniffers" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.SNIFFERS"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="System" android:name="com.bugtroid.System" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.SYSTEM"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_name" android:name="com.bugtroid.Bt_search" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.BT_SEARCH"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_name" android:name="com.bugtroid.Settings_main" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.SETTINGS_MAIN"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_name" android:name="com.bugtroid.perl" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.PERL"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_name" android:name="com.bugtroid.ruby" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.RUBY"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_name" android:name="com.bugtroid.python" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.PYTHON"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_name" android:name="com.bugtroid.php_mysql" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.PHP_MYSQL"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_name" android:name=".status_menu" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.STATUS_MENU"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_name" android:name="com.bugtroid.status_req" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.STATUS_REQ"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="Linux Pentesting/Forensics" android:name="com.bugtroid.menu_linux" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.MENU_LINUX"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="Web" android:name="com.bugtroid.linux_web" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.LINUX_WEB"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="Anonymity" android:name="com.bugtroid.linux_anonimato" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.LINUX_ANONIMATO"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="Bruteforce" android:name="com.bugtroid.linux_bruteforce" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.LINUX_BRUTEFORCE"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="Ddos" android:name="com.bugtroid.linux_ddos" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.LINUX_DDOS"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="Forensics" android:name="com.bugtroid.linux_forense" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.LINUX_FORENSE"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="Pentesting" android:name="com.bugtroid.linux_pentesting" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.LINUX_PENTESTING"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="Remote" android:name="com.bugtroid.linux_remote" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.LINUX_REMOTE"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="Security" android:name="com.bugtroid.linux_security">
+            <intent-filter>
+                <action android:name="android.intent.action.LINUX_SECURITY"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="Sniffers" android:name="com.bugtroid.linux_sniffers" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.LINUX_SNIFFERS"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="802.11" android:name="com.bugtroid.linux_wireless" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.LINUX_WIRELESS"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="Networking" android:name="com.bugtroid.linux_networking" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.LINUX_NETWORKING"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="Web" android:name="com.bugtroid.web" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.WEB"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="Crypto" android:name="com.bugtroid.linux_crypto" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.LINUX_CRYPTO"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="System" android:name="com.bugtroid.linux_system" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.LINUX_SYSTEM"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_name" android:name="com.bugtroid.info.info_proxybrowser" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.INFO_PROXYBROWSER"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_name" android:name="com.bugtroid.info.info_clean_master" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.INFO_CLEAN_MASTER"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_name" android:name="com.bugtroid.info.info_quicklab" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.INFO_QUICKLAB"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_name" android:name="com.bugtroid.info.info_orbot" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.INFO_ORBOT"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_name" android:name="com.bugtroid.info.info_fakegps" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.INFO_FAKEGPS"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_name" android:name="com.bugtroid.info.info_changemac" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.INFO_CHANGEMAC"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_name" android:name="com.bugtroid.info.info_orweb" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.INFO_ORWEB"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_name" android:name="com.bugtroid.info.info_proxydroid" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.INFO_PROXYDROID"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_name" android:name="com.bugtroid.info.info_ipchecker" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.INFO_IPCHECKER"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_name" android:name="com.bugtroid.info.info_proxyserver" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.INFO_PROXYSERVER"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_name" android:name="com.bugtroid.info.info_direccionip" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.INFO_DIRECCIONIP"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_name" android:name="com.bugtroid.info.info_spykit" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.INFO_SPYKIT"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_name" android:name="com.bugtroid.info.info_claveswifi" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.INFO_CLAVESWIFI"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_name" android:name="com.bugtroid.info.info_wifianalizer" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.INFO_WIFIANALIZER"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_name" android:name="com.bugtroid.info.info_liberarawifi" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.INFO_LIBERARAWIFI"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_name" android:name="com.bugtroid.info.info_mac2wepkey" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.INFO_MAC2WEPKEY"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_name" android:name="com.bugtroid.info.info_wifileaks" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.INFO_WIFILEAKS"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_name" android:name="com.bugtroid.info.info_wibr" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.INFO_WIBR"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_name" android:name="com.bugtroid.info.info_wlanaudit" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.INFO_WLANAUDIT"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_name" android:name="com.bugtroid.info.info_pulwifi" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.INFO_PULWIFI"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_name" android:name="com.bugtroid.info.info_wifipass" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.INFO_WIFIPASS"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_name" android:name="com.bugtroid.info.info_mac2wepkey2" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.INFO_MAC2WEPKEY2"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_name" android:name="com.bugtroid.info.info_routerkeygen" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.INFO_ROUTERKEYGEN"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_name" android:name="com.bugtroid.info.info_testerwpa" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.INFO_TESTERWPA"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_name" android:name="com.bugtroid.info.info_opensignal" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.INFO_OPENSIGNAL"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_name" android:name="com.bugtroid.info.info_penetrate" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.INFO_PENETRATE"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_name" android:name="com.bugtroid.info.info_airmon" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.INFO_AIRMON"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_name" android:name="com.bugtroid.info.info_jazztel" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.INFO_JAZZTEL"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_name" android:name="com.bugtroid.info.info_wpspin" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.INFO_WPSPIN"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_name" android:name="com.bugtroid.info.info_wifikill" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.INFO_WIFIKILL"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_name" android:name="com.bugtroid.info.info_wifiradar" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.INFO_WIFIRADAR"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_name" android:name="com.bugtroid.info.info_routerbruteforce" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.INFO_ROUTERBRUTEFORCE"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_name" android:name="com.bugtroid.info.info_routerpwn" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.INFO_ROUTERPWN"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_name" android:name="com.bugtroid.info.info_andosid" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.INFO_ANDOSID"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_name" android:name="com.bugtroid.info.info_droidswarm" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.INFO_DROIDSWARM"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_name" android:name="com.bugtroid.info.info_loic1" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.INFO_LOIC1"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_name" android:name="com.bugtroid.info.info_loic2" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.INFO_LOIC2"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_name" android:name="com.bugtroid.info.info_smsbomber" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.INFO_SMSBOMBER"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_name" android:name="com.bugtroid.info.info_smsretaliator" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.INFO_SMSRETALIATOR"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_name" android:name="com.bugtroid.info.info_hashdroid" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.INFO_HASHDROID"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_name" android:name="com.bugtroid.info.info_hashdecrypt" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.INFO_HASHDECRYPT"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_name" android:name="com.bugtroid.info.info_cryptonite" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.INFO_CRYPTONITE"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_name" android:name="com.bugtroid.info.info_apg" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.INFO_APG"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_name" android:name="com.bugtroid.info.info_crypticsms" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.INFO_CRYPTICSMS"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_name" android:name="com.bugtroid.info.info_sqlcipher" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.INFO_SQLCIPHER"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_name" android:name="com.bugtroid.info.info_hashpass" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.INFO_HASHPASS"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_name" android:name="com.bugtroid.info.info_simcard" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.INFO_SIMCARD"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_name" android:name="com.bugtroid.info.info_loggy" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.INFO_LOGGY"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_name" android:name="com.bugtroid.info.info_wificredential" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.INFO_WIFICREDENTIAL"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_name" android:name="com.bugtroid.info.info_undelete" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.INFO_UNDELETE"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_name" android:name="com.bugtroid.info.info_cellid" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.INFO_CELLID"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_name" android:name="com.bugtroid.info.info_alogcat" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.INFO_ALOGCAT"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_name" android:name="com.bugtroid.info.info_wifikey" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.INFO_WIFIKEY"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_name" android:name="com.bugtroid.info.info_exif" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.INFO_EXIF"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_name" android:name="com.bugtroid.info.info_usbcleaver" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.INFO_USBCLEAVER"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_name" android:name="com.bugtroid.info.info_wirelesstether" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.INFO_WIRELESSTETHER"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_name" android:name="com.bugtroid.info.info_networkportdatabase" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.INFO_NETWORKPORTDATABASE"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_name" android:name="com.bugtroid.info.info_anmap" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.INFO_ANMAP"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_name" android:name="com.bugtroid.info.info_foxfi" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.INFO_FOXFI"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_name" android:name="com.bugtroid.info.info_fing" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.INFO_FING"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_name" android:name="com.bugtroid.info.info_ipv6" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.INFO_IPV6"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_name" android:name="com.bugtroid.info.info_eznetscan" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.INFO_EZNETSCAN"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_name" android:name="com.bugtroid.info.info_netscan" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.INFO_NETSCAN"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_name" android:name="com.bugtroid.info.info_networkdiscover" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.INFO_NETWORKDISCOVER"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_name" android:name="com.bugtroid.info.info_andftp" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.INFO_ANDFTP"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_name" android:name="com.bugtroid.info.info_andsmb" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.INFO_ANDSMB"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_name" android:name="com.bugtroid.info.info_landroid" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.INFO_LANDROID"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_name" android:name="com.bugtroid.info.info_wakeonlan" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.INFO_WAKEONLAN"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_name" android:name="com.bugtroid.info.info_connectbot" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.INFO_CONNECTBOT"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_name" android:name="com.bugtroid.info.info_sshtunnel" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.INFO_SSHTUNNEL"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_name" android:name="com.bugtroid.info.info_firebind" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.INFO_FIREBIND"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_name" android:name="com.bugtroid.info.info_connectsql" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.INFO_CONNECTSQL"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_name" android:name="com.bugtroid.info.info_mamsoft" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.INFO_MAMSOFT"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_name" android:name="com.bugtroid.info.info_httping" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.INFO_HTTPING"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_name" android:name="com.bugtroid.info.info_portforwarder" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.INFO_PORTFORWARDER"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_name" android:name="com.bugtroid.info.info_bulsecurity" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.INFO_BULSECURITY"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_name" android:name="com.bugtroid.info.info_nessus" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.INFO_NESSUS"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_name" android:name="com.bugtroid.info.info_zanti" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.INFO_ZANTI"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_name" android:name="com.bugtroid.info.info_dsploit" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.INFO_DSPLOIT"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_name" android:name="com.bugtroid.info.info_wifiinspect" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.INFO_WIFIINSPECT"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_name" android:name="com.bugtroid.info.exploit0day" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.EXPLOIT0DAY"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_name" android:name="com.bugtroid.info.info_123people" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.INFO_123PEOPLE"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_name" android:name="com.bugtroid.info.info_gmon2" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.INFO_GMON2"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_name" android:name="com.bugtroid.info.info_wiglewifi" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.INFO_WIGLEWIFI"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_name" android:name="com.bugtroid.info.info_mbsearch" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.INFO_MBSEARCH"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_name" android:name="com.bugtroid.info.info_peoplesearch" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.INFO_PEOPLESEARCH"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_name" android:name="com.bugtroid.info.info_searchpeople" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.INFO_SEARCHPEOPLE"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_name" android:name="com.bugtroid.info.info_kgbpeople" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.INFO_KGBPEOPLE"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_name" android:name="com.bugtroid.info.info_monsterspyder" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.INFO_MONSTERSPYDER"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_name" android:name="com.bugtroid.info.info_fluclient" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.INFO_FLUCLIENT"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_name" android:name="com.bugtroid.info.info_dyndns" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.INFO_DYNDNS"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_name" android:name="com.bugtroid.info.info_blueremote" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.INFO_BLUEREMOTE"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_name" android:name="com.bugtroid.info.info_noip" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.INFO_NOIP"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_name" android:name="com.bugtroid.info.info_airdroid" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.INFO_AIRDROID"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_name" android:name="com.bugtroid.info.info_teamviwer" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.INFO_TEAMVIWER"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_name" android:name="com.bugtroid.info.info_webkey" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.INFO_WEBKEY"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_name" android:name="com.bugtroid.info.info_paw" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.INFO_PAW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_name" android:name="com.bugtroid.info.info_dynamicdns" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.INFO_DYNAMICDNS"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_name" android:name="com.bugtroid.info.info_btinfo" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.INFO_BTINFO"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_name" android:name="com.bugtroid.info.info_androidvnc" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.INFO_ANDROIDVNC"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_name" android:name="com.bugtroid.info.info_noip2" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.INFO_NOIP2"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_name" android:name="com.bugtroid.info.info_scriptingforandroid" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.INFO_SCRIPTINGFORANDROID"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_name" android:name="com.bugtroid.info.info_perl4android" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.INFO_PERL4ANDROID"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_name" android:name="com.bugtroid.info.info_python3" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.INFO_PYTHON3"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_name" android:name="com.bugtroid.info.info_python" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.INFO_PYTHON"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_name" android:name="com.bugtroid.info.info_llama" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.INFO_LLAMA"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_name" android:name="com.bugtroid.info.info_scriptlauncher" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.INFO_SCRIPTLAUNCHER"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_name" android:name="com.bugtroid.info.info_taskbomb" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.INFO_TASKBOMB"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_name" android:name="com.bugtroid.info.info_stripguard" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.INFO_STRIPGUARD"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_name" android:name="com.bugtroid.info.info_keepass" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.INFO_KEEPASS"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_name" android:name="com.bugtroid.info.info_droidwall" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.INFO_DROIDWALL"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_name" android:name="com.bugtroid.info.info_wifiprotector" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.INFO_WIFIPROTECTOR"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_name" android:name="com.bugtroid.info.info_mercury1" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.INFO_MERCURY1"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_name" android:name="com.bugtroid.info.info_mercury2" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.INFO_MERCURY2"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_name" android:name="com.bugtroid.info.info_secutirykey" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.INFO_SECUTIRYKEY"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_name" android:name="com.bugtroid.info.info_blacklist" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.INFO_BLACKLIST"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_name" android:name="com.bugtroid.info.info_redphone" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.INFO_REDPHONE"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_name" android:name="com.bugtroid.info.info_droidsheepguard" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.INFO_DROIDSHEEPGUARD"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_name" android:name="com.bugtroid.info.info_sslstrip" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.INFO_SSLSTRIP"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_name" android:name="com.bugtroid.info.info_droidsniff" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.INFO_DROIDSNIFF"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_name" android:name="com.bugtroid.info.info_droidsheep" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.INFO_DROIDSHEEP"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_name" android:name="com.bugtroid.info.info_shark" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.INFO_SHARK"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_name" android:name="com.bugtroid.info.info_sharkreader" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.INFO_SHARKREADER"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_name" android:name="com.bugtroid.info.info_facesniff" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.INFO_FACESNIFF"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_name" android:name="com.bugtroid.info.info_arpspoof" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.INFO_ARPSPOOF"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_name" android:name="com.bugtroid.info.info_netspoofer" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.INFO_NETSPOOFER"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_name" android:name="com.bugtroid.info.info_intercepter" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.INFO_INTERCEPTER"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_name" android:name="com.bugtroid.info.info_piik" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.INFO_PIIK"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_name" android:name="com.bugtroid.info.info_rootbrowser" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.INFO_ROOTBROWSER"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_name" android:name="com.bugtroid.info.info_autorun" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.INFO_AUTORUN"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_name" android:name="com.bugtroid.info.info_cpuoverlay" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.INFO_CPUOVERLAY"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_name" android:name="com.bugtroid.info.info_archidroid" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.INFO_ARCHIDROID"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_name" android:name="com.bugtroid.info.info_unrar" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.INFO_UNRAR"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_name" android:name="com.bugtroid.info.info_zipper" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.INFO_ZIPPER"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_name" android:name="com.bugtroid.info.info_androphp" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.INFO_ANDROPHP"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_name" android:name="com.bugtroid.info.info_adminpanel" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.INFO_ADMINPANEL"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_name" android:name=".about" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.ABOUT"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_name" android:name=".AboutDialog" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.ABOUTDIALOG"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="AV&apos;s" android:name="com.bugtroid.av">
+            <intent-filter>
+                <action android:name="android.intent.action.AV"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_name" android:name="com.bugtroid.info.info_virustotal" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.INFO_VIRUSTOTAL"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_name" android:name="com.bugtroid.info.info_zonerantivirus" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.INFO_ZONERANTIVIRUS"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_name" android:name="com.bugtroid.info.info_antivirus" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.INFO_ANTIVIRUS"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_name" android:name="com.bugtroid.info.info_drweb" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.INFO_DRWEB"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_name" android:name="com.bugtroid.info.info_avast" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.INFO_AVAST"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_name" android:name="com.bugtroid.info.info_avira" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.INFO_AVIRA"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_name" android:name="com.bugtroid.info.info_aviraussd" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.INFO_AVIRAUSSD"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_name" android:name="com.bugtroid.info.info_dnsenum" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.INFO_DNSENUM"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_name" android:name="com.bugtroid.info.info_admincpfinder" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.INFO_ADMINCPFINDER"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_name" android:name="com.bugtroid.info.info_adminfinder" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.INFO_ADMINFINDER"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_name" android:name="com.bugtroid.info.info_bugtraqspyder" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.INFO_BUGTRAQSPYDER"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_name" android:name="com.bugtroid.info.info_sqlninja" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.INFO_SQLNINJA"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_name" android:name="com.bugtroid.info.info_curl" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.INFO_CURL"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_name" android:name="com.bugtroid.info.info_iodine" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.INFO_IODINE"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_name" android:name="com.bugtroid.info.info_git" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.INFO_GIT"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_name" android:name="com.bugtroid.info.info_uagen" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.INFO_UAGEN"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_name" android:name="com.bugtroid.info.info_suiteaircrack" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.INFO_SUITEAIRCRACK"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_name" android:name="com.bugtroid.info.info_airbase" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.INFO_AIRBASE"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_name" android:name="com.bugtroid.info.info_airdecap" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.INFO_AIRDECAP"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_name" android:name="com.bugtroid.info.info_aireplay" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.INFO_AIREPLAY"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_name" android:name="com.bugtroid.info.info_airserv" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.INFO_AIRSERV"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_name" android:name="com.bugtroid.info.info_besside" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.INFO_BESSIDE"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_name" android:name="com.bugtroid.info.info_ivstools" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.INFO_IVSTOOLS"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_name" android:name="com.bugtroid.info.info_makeivs" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.INFO_MAKEIVS"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_name" android:name="com.bugtroid.info.info_aircrack" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.INFO_AIRCRACK"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_name" android:name="com.bugtroid.info.info_airdecloak" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.INFO_AIRDECLOAK"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_name" android:name="com.bugtroid.info.info_airtun" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.INFO_AIRTUN"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_name" android:name="com.bugtroid.info.info_bessidecrawler" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.INFO_BESSIDECRAWLER"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_name" android:name="com.bugtroid.info.info_kstats" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.INFO_KSTATS"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_name" android:name="com.bugtroid.info.info_packetforge" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.INFO_PACKETFORGE"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_name" android:name="com.bugtroid.info.info_tftpbrute" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.INFO_TFTPBRUTE"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_name" android:name="com.bugtroid.info.info_john" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.INFO_JOHN"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_name" android:name="com.bugtroid.info.info_ncrack" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.INFO_NCRACK"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_name" android:name="com.bugtroid.info.info_udpflood" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.INFO_UDPFLOOD"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_name" android:name="com.bugtroid.info.info_peframe" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.INFO_PEFRAME"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_name" android:name="com.bugtroid.info.info_nmapkit" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.INFO_NMAPKIT"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_name" android:name="com.bugtroid.info.info_nmap" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.INFO_NMAP"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_name" android:name="com.bugtroid.info.info_ncat" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.INFO_NCAT"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_name" android:name="com.bugtroid.info.info_nping" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.INFO_NPING"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_name" android:name="com.bugtroid.info.info_ndiff" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.INFO_NDIFF"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_name" android:name="com.bugtroid.info.info_cge" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.INFO_CGE"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_name" android:name="com.bugtroid.info.info_ciscopack" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.INFO_CISCOPACK"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_name" android:name="com.bugtroid.info.info_backnoya" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.INFO_BACKNOYA"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_name" android:name="com.bugtroid.info.info_bugback" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.INFO_BUGBACK"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_name" android:name="com.bugtroid.info.info_blacklist2" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.INFO_BLACKLIST2"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_name" android:name="com.bugtroid.info.info_tcpdump" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.INFO_TCPDUMP"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_name" android:name="com.bugtroid.info.info_rtmpdump" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.INFO_RTMPDUMP"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_name" android:name="com.bugtroid.info.info_ccrypt" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.INFO_CCRYPT"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_name" android:name="com.bugtroid.info.info_gcc" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.INFO_GCC"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="Yeahhh!!!" android:name="com.bugtroid.sorpresa" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.SORPRESA"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_name" android:name="com.bugtroid.info.info_flu" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.INFO_FLU"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_name" android:name="com.bugtroid.info.info_ofs" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.INFO_OFS"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_name" android:name="com.bugtroid.info.info_ettercap" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.INFO_ETTERCAP"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_name" android:name="com.bugtroid.info.info_spt" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.INFO_SPT"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_name" android:name="com.bugtroid.info.info_ghost" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.INFO_GHOST"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_name" android:name="com.bugtroid.info.info_ghostsamba" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.INFO_GHOSTSAMBA"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_name" android:name="com.bugtroid.info.info_ghostsftp" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.INFO_GHOSTSFTP"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_name" android:name="com.bugtroid.info.info_zarchiver" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.INFO_ZARCHIVER"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_name" android:name="com.bugtroid.info.info_os" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.INFO_OS"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_name" android:name="com.bugtroid.info.info_rom" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.INFO_ROM"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_name" android:name="com.bugtroid.info.info_androidassistant" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.INFO_ANDROIDASSISTANT"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_name" android:name="com.bugtroid.info.info_rambooster" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.INFO_RAMBOOSTER"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_name" android:name="com.bugtroid.info.info_jetty" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.INFO_JETTY"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+    </application>
+</manifest>

@@ -1,0 +1,36 @@
+#!/system/bin/sh
+
+mkdir /data/data/com.bugtroid/tools/
+mkdir /data/data/com.bugtroid/tools/web
+wget http://www.bugtraq-team.com:6013/android/linux/web/curl.zip -O /data/data/com.bugtroid/tools/web/curl.zip
+cd /data/data/com.bugtroid/tools/web/
+unzip /data/data/com.bugtroid/tools/web/curl.zip
+chmod 777 /data/data/com.bugtroid/tools
+chmod 777 /data/data/com.bugtroid/tools/web 
+chmod 777 /data/data/com.bugtroid/tools/web/curl
+chmod 777 /data/data/com.bugtroid/tools/web/curl/*
+chmod 777 /data/data/com.bugtroid/tools/web/curl/lib/*
+chmod 777 /data/data/com.bugtroid/tools/web/curl/xbin/*
+
+rm /sdcard/Download/curl
+rm /data/data/com.bugtroid/curl
+rm /data/data/com.bugtroid/tools/web/curl.zip
+
+mount -o remount,rw -t yaffs2 /dev/block/mtdblock7 /system
+cd /data/data/com.bugtroid/tools/web/curl/xbin/
+cp /data/data/com.bugtroid/tools/web/curl/xbin/* /system/bin/
+cd /data/data/com.bugtroid/tools/web/curl/lib/
+cp /data/data/com.bugtroid/tools/web/curl/lib/* /system/lib/
+chmod 0755 /system/bin/curl
+mount -o remount,ro -t yaffs2 /dev/block/mtdblock7 /system
+
+
+if [ -d /data/data/com.bugtroid/tools/web/curl ];
+then
+
+    touch /data/data/com.bugtroid/.curl
+
+else
+   echo "No instalado."
+fi
+

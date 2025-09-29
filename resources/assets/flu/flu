@@ -1,0 +1,43 @@
+#!/system/bin/sh
+
+ 
+        #Descarga
+        wget http://www.bugtraq-team.com:6013/android/androphp/flubbdd.zip -O /data/data/com.ayansoft.androphp/flubbdd.zip
+        wget http://www.bugtraq-team.com:6013/android/androphp/flu.zip -O /data/data/com.ayansoft.androphp/flu.zip
+
+#Mirar el usuario
+
+#copiamos 
+
+cp /data/data/com.ayansoft.androphp/flu.zip /sdcard/www/
+cd /sdcard/www/
+unzip -o flu.zip
+rm /sdcard/www/flu.zip
+rm /data/data/com.ayansoft.androphp/flu.zip
+
+#copiamos la BBDD
+cp /data/data/com.ayansoft.androphp/flubbdd.zip /data/data/com.ayansoft.androphp/mysql/data/
+cd /data/data/com.ayansoft.androphp/mysql/data
+unzip -o *.zip
+rm *.zip
+rm /data/data/com.ayansoft.androphp/flubbdd.zip
+
+
+#reiniciar proceso
+pkill com.ayansoft.androphp
+
+#borrar tmp
+
+rm /sdcard/Download/flu
+rm /data/data/com.bugtroid/flu
+
+
+
+if [ -d /sdcard/www/flu ];
+then
+
+    touch /data/data/com.bugtroid/.flu
+
+else
+   echo "No instalado."
+fi

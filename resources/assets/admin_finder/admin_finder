@@ -1,0 +1,23 @@
+#!/system/bin/sh
+
+
+mkdir /data/data/com.bugtroid/tools/
+mkdir /data/data/com.bugtroid/tools/web
+mkdir /data/data/com.bugtroid/tools/web/admin_finders
+wget http://www.bugtraq-team.com:6013/android/linux/web/admin_finders/admin_CP_finder.pl -O /data/data/com.bugtroid/tools/web/admin_finders/admin_CP_finder.pl
+chmod 777 /data/data/com.bugtroid/tools/
+chmod 777 /data/data/com.bugtroid/tools/web 
+chmod 777 /data/data/com.bugtroid/tools/web/admin_finders
+chmod 777 /data/data/com.bugtroid/tools/web/admin_finders/admin_CP_finder.pl
+rm /sdcard/Download/admin_finder
+rm /data/data/com.bugtroid/admin_finder
+ 
+
+if [ -f /data/data/com.bugtroid/tools/web/admin_finders/admin_CP_finder.pl ];
+then
+
+    touch /data/data/com.bugtroid/.admin_finder
+
+else
+   echo "No instalado."
+fi

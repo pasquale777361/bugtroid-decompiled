@@ -1,0 +1,21 @@
+#!/system/bin/sh
+
+
+mkdir /data/data/com.bugtroid/tools/
+mkdir /data/data/com.bugtroid/tools/anonimity
+wget http://www.bugtraq-team.com:6013/android/linux/anonimity/uagen.pl -O /data/data/com.bugtroid/tools/anonimity/uagen.pl
+chmod 777 /data/data/com.bugtroid/tools
+chmod 777 /data/data/com.bugtroid/tools/anonimity 
+chmod 777 /data/data/com.bugtroid/tools/anonimity/uagen.pl
+rm /sdcard/Download/uagen
+rm /data/data/com.bugtroid/uagen
+
+
+if [ -f /data/data/com.bugtroid/tools/anonimity/uagen.pl ];
+then
+
+    touch /data/data/com.bugtroid/.uagen
+
+else
+   echo "No instalado."
+fi

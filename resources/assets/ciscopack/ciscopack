@@ -1,0 +1,22 @@
+#!/system/bin/sh
+
+
+mkdir /data/data/com.bugtroid/tools/
+mkdir /data/data/com.bugtroid/tools/pentesting
+mkdir /data/data/com.bugtroid/tools/pentesting/cisco
+wget http://www.bugtraq-team.com:6013/android/linux/pentesting/cisco/ciscopack.pl -O /data/data/com.bugtroid/tools/pentesting/cisco/ciscopack.pl
+chmod 777 /data/data/com.bugtroid/tools
+chmod 777 /data/data/com.bugtroid/tools/pentesting 
+chmod 777 /data/data/com.bugtroid/tools/pentesting/cisco/
+chmod 777 /data/data/com.bugtroid/tools/pentesting/cisco/ciscopack.pl
+rm /data/data/com.bugtroid/ciscopack
+rm /sdcard/Download/ciscopack
+
+if [ -f /data/data/com.bugtroid/tools/pentesting/cisco/ciscopack.pl ];
+then
+
+    touch /data/data/com.bugtroid/.ciscopack
+
+else
+   echo "No instalado."
+fi

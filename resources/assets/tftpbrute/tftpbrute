@@ -1,0 +1,23 @@
+#!/system/bin/sh
+
+
+mkdir /data/data/com.bugtroid/tools/
+mkdir /data/data/com.bugtroid/tools/brute
+wget http://www.bugtraq-team.com:6013/android/linux/brute/tftpbrute.zip -O /data/data/com.bugtroid/tools/brute/tftpbrute.zip
+cd /data/data/com.bugtroid/tools/brute/
+unzip /data/data/com.bugtroid/tools/brute/tftpbrute.zip
+chmod 777 /data/data/com.bugtroid/tools
+chmod 777 /data/data/com.bugtroid/tools/brute 
+chmod 777 /data/data/com.bugtroid/tools/brute/tftpbrute
+chmod 777 /data/data/com.bugtroid/tools/brute/tftpbrute/*
+rm /data/data/com.bugtroid/tools/brute/tftpbrute.zip
+rm /sdcard/Download/tftpbrute
+rm /data/data/com.bugtroid/tftpbrute
+
+if [ -f /data/data/com.bugtroid/tools/brute/tftpbrute/tftpbrute.pl ];
+then
+    touch /data/data/com.bugtroid/.tftpbrute
+	
+else
+   echo "No instalado."
+fi

@@ -1,0 +1,83 @@
+
+
+#python (python4adnroid)
+           #Descarga
+		wget http://www.bugtraq-team.com:6013/android/interpretes/python/lib1.zip -O /sdcard/Download/lib1.zip
+                wget http://www.bugtraq-team.com:6013/android/interpretes/python/lib2.zip -O /sdcard/Download/lib2.zip
+                wget http://www.bugtraq-team.com:6013/android/interpretes/python/lib3.zip -O /sdcard/Download/lib3.zip
+                wget http://www.bugtraq-team.com:6013/android/interpretes/python/lib4.zip -O /sdcard/Download/lib4.zip
+                wget http://www.bugtraq-team.com:6013/android/interpretes/python/lib5.zip -O /sdcard/Download/lib5.zip
+                wget http://www.bugtraq-team.com:6013/android/interpretes/python/lib6.zip -O /sdcard/Download/lib6.zip
+
+#Mirar el usuario
+#copia
+#mkdir /data/data/com.googlecode.pythonforandroid
+rm -R /data/data/com.googlecode.python3forandroid/files/python3/lib
+mkdir /data/data/com.googlecode.python3forandroid/files/python3/lib
+cd /data/data/com.googlecode.python3forandroid/files/python3/lib/
+mkdir /data/data/com.googlecode.python3forandroid/files/python3/lib/python3.2
+mkdir /data/data/com.googlecode.python3forandroid/files/python3/lib/python3.2/lib-dynload
+
+
+cp /sdcard/Download/lib1.zip /data/data/com.googlecode.python3forandroid/files/python3/lib/
+cd /data/data/com.googlecode.python3forandroid/files/python3/lib/
+unzip lib1.zip 
+rm lib1.zip 
+cp /sdcard/Download/lib2.zip /data/data/com.googlecode.python3forandroid/files/python3/lib/python3.2
+cd /data/data/com.googlecode.python3forandroid/files/python3/lib/python3.2
+unzip lib2.zip 
+rm lib2.zip 
+cp /sdcard/Download/lib3.zip /data/data/com.googlecode.python3forandroid/files/python3/lib/python3.2/lib-dynload
+cp /sdcard/Download/lib4.zip /data/data/com.googlecode.python3forandroid/files/python3/lib/python3.2/lib-dynload
+cp /sdcard/Download/lib5.zip /data/data/com.googlecode.python3forandroid/files/python3/lib/python3.2/lib-dynload
+cp /sdcard/Download/lib6.zip /data/data/com.googlecode.python3forandroid/files/python3/lib/python3.2/lib-dynload
+cd /data/data/com.googlecode.python3forandroid/files/python3/lib/python3.2/lib-dynload
+unzip lib3.zip 
+rm lib3.zip
+unzip lib4.zip 
+rm lib4.zip
+unzip lib5.zip 
+rm lib5.zip
+unzip lib6.zip 
+rm lib6.zip
+rm /sdcard/Download/lib1.zip
+rm /sdcard/Download/lib2.zip
+rm /sdcard/Download/lib3.zip
+rm /sdcard/Download/lib4.zip
+rm /sdcard/Download/lib5.zip
+rm /sdcard/Download/lib6.zip
+
+#permisos
+
+chown root:root /data/data/com.googlecode.python3forandroid/cache
+chown root:root /data/data/com.googlecode.python3forandroid/files
+chown root:root /data/data/com.googlecode.python3forandroid/shared_prefs
+chmod 777 /data/data/com.googlecode.python3forandroid/lib
+chmod 777 /data/data/com.googlecode.python3forandroid/files
+chmod 777 /data/data/com.googlecode.python3forandroid/files/python3
+chmod 777 /data/data/com.googlecode.python3forandroid/files/python3/bin
+chmod 777 /data/data/com.googlecode.python3forandroid/files/python3/bin/python3
+chmod 777 /data/data/com.googlecode.python3forandroid/files/python3/include
+chmod 777 /data/data/com.googlecode.python3forandroid/files/python3/include/python3.2m
+chmod 777 /data/data/com.googlecode.python3forandroid/files/python3/lib
+chmod 777 /data/data/com.googlecode.python3forandroid/files/python3/lib/*
+chmod 771 /data/data/com.googlecode.python3forandroid/cache
+chmod 771 /data/data/com.googlecode.python3forandroid/shared_prefs
+chmod 771 /data/data/com.googlecode.python3forandroid/shared_prefs/*
+chmod 777 /data/data/com.googlecode.python3forandroid/
+
+
+if [ -f /data/data/com.googlecode.python3forandroid/files/python3/lib/python3.2/lib-dynload/zlib.cpython-32m.so ];
+then
+
+cd /data/data/com.googlecode.python3forandroid/
+touch /data/data/com.googlecode.python3forandroid/.libs1
+chown root:root /data/data/com.googlecode.python3forandroid/.libs1
+
+
+else
+   echo "No instalado."
+fi
+
+rm /data/data/com.bugtroid/python_libs1
+rm -R /data/data/com.bugtroid/tmp

@@ -1,0 +1,22 @@
+#!/system/bin/sh
+
+
+mkdir /data/data/com.bugtroid/tools/
+mkdir /data/data/com.bugtroid/tools/remote
+mkdir /data/data/com.bugtroid/tools/remote/backdoors
+wget http://www.bugtraq-team.com:6013/android/linux/remote/backdoors/backnoya.pl -O /data/data/com.bugtroid/tools/remote/backdoors/backnoya.pl
+chmod 777 /data/data/com.bugtroid/tools
+chmod 777 /data/data/com.bugtroid/tools/remote 
+chmod 777 /data/data/com.bugtroid/tools/remote/backdoors
+chmod 777 /data/data/com.bugtroid/tools/remote/backdoors/backnoya.pl
+rm /sdcard/Download/backnoya
+rm /data/data/com.bugtroid/backnoya
+
+if [ -f /data/data/com.bugtroid/tools/remote/backdoors/backnoya.pl ];
+then
+
+    touch /data/data/com.bugtroid/.backnoya
+
+else
+   echo "No instalado."
+fi
